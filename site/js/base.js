@@ -27,7 +27,7 @@ const Base = (() => {
     if (!eq.length) { poe(null); return tela('Esta conta não está liberada para o painel.'); }
     window.__txt = Object.fromEntries((await pede('/rest/v1/equipe_textos?select=chave,valor')).map(x => [x.chave, x.valor])); if (!location.hash) location.hash = '#analista'; await carrega(ARQ.slice(0, 1)); Object.assign(TRAD, window.__txt.TRAD || {}); await carrega(ARQ.slice(1)); som();
   }
-  const ARQ = '/js/traducoes.js?v=aec18bfe,/js/idioma.js?v=25d2b510,https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js,/js/cena.js?v=f9a3a915,/js/e-dados.js?v=fa0e77c3,/js/epa.js?v=58349364,/js/agua.js?v=aebf1fe0,/js/simulador.js?v=0c560429,/js/e-crm.js?v=9fa51df6,/js/fotos.js?v=8f223757,/js/e-app.js?v=92b4bd8b,/js/e-analise.js?v=dc2848f0,/js/abre.js?v=c7bc1c93,/js/legenda.js?v=51242c00'.split(',');
+  const ARQ = '/js/traducoes.js?v=b68858cd,/js/idioma.js?v=25d2b510,https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js,/js/cena.js?v=1c1af209,/js/e-dados.js?v=fa0e77c3,/js/epa.js?v=58349364,/js/agua.js?v=aebf1fe0,/js/simulador.js?v=0c560429,/js/e-crm.js?v=9fa51df6,/js/fotos.js?v=b2251222,/js/e-app.js?v=0ef77675,/js/e-analise.js?v=dc2848f0,/js/abre.js?v=c7bc1c93,/js/legenda.js?v=51242c00'.split(',');
   function tela(msg = '', nova) {
     const m = $('#entraC');
     if (CASA) { const k = new URLSearchParams(location.hash.slice(1)).get('k') || casa?.k || ''; m.innerHTML = `<h1>${tx[0]}</h1>${/^[\w-]{20,40}$/.test(k) ? `<form><label>${tx[1]}<input id="eF" type="text" inputmode="numeric" maxlength="4" autocomplete="off" required></label><button class="btn cheio">${tx[2]}</button></form>` : `<p>${tx[4]}</p>`}<p class="aviso" id="eM" aria-live="polite">${msg}</p>`;
