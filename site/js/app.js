@@ -133,7 +133,7 @@ function rola() {
   if (!p) { Cena.parar(); return; }
   const veio = Cena.nome; if (p.id !== 'ciclo') Cena.ir(p.dataset.cena); adianta(p); if (p.id === 'garrafas' && veio !== 'prat') garConta(); if (p.id === 'dinheiro' && veio !== 'fluxo') Cena.fluxo.para(S.r.dinheiro === 'casa' ? 'casa' : 'loja'); if (p.id === 'torneira') Cena.cozinha(.16); if (p.id === 'corpo' && veio !== 'corpo') corpoCena(); if (p.id === 'ferver' && veio !== 'panela') ferve(); const b = p.getBoundingClientRect();
   if (p.id === 'cozinha') Cena.cozinha(Math.min(1, Math.max(0, -b.top / (b.height - H))));
-  if (p.id === 'raiox') Cena.raiox(Math.min(1, Math.max(0, -b.top / (b.height - H)))); if (p.id === 'historia') Cena.historia(Math.min(1, Math.max(0, -b.top / (b.height - H * .9))));
+  if (p.id === 'raiox') Cena.raiox(Math.min(1, Math.max(0, -b.top / (b.height - H)))); if (p.id === 'historia') Cena.historia(.045 + .955 * Math.min(1, Math.max(0, -b.top / (b.height - H * .9))));
   if (p.id === 'ciclo' || p.id === 'sistema') { const q = [...p.children], i = q.reduce((a, e, k) => { const r = e.getBoundingClientRect(), d = Math.abs((r.top + r.bottom) / 2 - H / 2); return d < a[0] ? [d, k] : a; }, [1e9, 0])[1]; if (p.pass !== i) { p.pass = i; if (p.id === 'sistema') Cena.passo('tanque', i - 1); else if (i < 9 || i > 12) Cena.passo('ciclo', i > 12 ? i - 4 : i); else Cena.passo('filtros', i - 9); } if (p.id === 'ciclo') Cena.ir(p.pass > 8 && p.pass < 13 ? 'filtros' : 'ciclo'); }
 }
 addEventListener('scroll', () => { if (!tique) tique = requestAnimationFrame(rola); }, { passive: true }); addEventListener('resize', rola);
@@ -213,7 +213,7 @@ function lab(novo) {
   pergunta(p.id, p.q, $('#qp'), segue);
 }
 function labFim(el) {
-  Cena.ir('abertura');
+  Cena.ir('cozinha'); Cena.cozinha(.16);
   el.innerHTML = `${trilha(7, 6)}<h2 style="font-size:clamp(26px,2.8vw,38px)">${tx('{casal}, qual prova mais preocupou vocês?')}</h2><div class="ops" id="pre">${PROVAS.map(p => `<button class="op" type="button" data-p="${p.nome}" aria-pressed="${S.preocupa === p.nome}">${p.nome}</button>`).join('')}</div><div id="pq"></div>${Relatorio.bloco()}<div class="fim"><button class="link" type="button" id="refaz">Refazer as provas</button></div>`;
   $('#refaz').onclick = () => { S.lab = 0; Repouso.zera(); lab(1); };
   const pq = () => { if (!S.preocupa) return; $('#pq').innerHTML = `<label>Por quê?<textarea id="pqt" placeholder="Escreva com as palavras da família">${esc(S.porque)}</textarea></label><div class="ops">${['Pelas crianças', 'Pela pele e o cabelo', 'Pela comida', 'Pelo dinheiro', 'Pelos canos e aparelhos'].map(x => `<button class="op" type="button" data-t="${x}">${x}</button>`).join('')}</div><div id="muda" style="margin-top:16px"></div>`;

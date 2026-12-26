@@ -10,10 +10,11 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Aquafeel Philly Water & Health", "url": "https://aquafeelphilly.com/", "telephone": "+1-240-780-6473", "areaServed": ["Pennsylvania", "New Jersey", "Delaware", "Maryland", "Virginia"], "knowsLanguage": ["pt", "es", "en"]}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#e4eaef">
+<link rel="preload" as="image" href="/video/gota.webp" media="(max-aspect-ratio:1/1)"><link rel="preload" as="image" href="/video/gota-g.webp" media="(min-aspect-ratio:1/1)">
 <link rel="icon" href="/img/gota-azul.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css">
-<link rel="stylesheet" href="/css/site.css?v=1b035a35">
+<link rel="stylesheet" href="/css/site.css?v=94be9601">
 </head>
 <body>
 <a class="salta" href="#inicio">Pular para o conteúdo</a>
@@ -31,11 +32,18 @@
 <div id="menuL" hidden><div class="idi seg" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div><a href="#historia">História</a><a href="#agua-local">Água local</a><a href="#agendar">Agendar análise</a><a href="#cozinha">A água na cozinha</a><a href="#ciclo">Caminho da água</a><a href="#agua-local">Contaminantes do meu ZIP</a><a href="#corpo">O que faz no corpo</a><a href="#numeros">Números da região</a><a href="#guardiao">Cuidado da família</a><a href="#contaminantes">Contaminantes</a><a href="#torneira">Análise</a><a href="#sistema">Programa</a><button type="button" data-abre="analise">Análise gratuita</button></div>
 
 <main id="venda">
-  <section class="palco" id="inicio" data-cena="abertura"><div class="quadro parada"><div class="papel">
-    <h1>A saúde da família começa pela água</h1>
-    <p class="lead">Vocês escolhem a comida, a escola e o médico. Hoje, vamos olhar juntos para a água que entra em casa todos os dias.</p>
-    <div class="idi seg" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div><div class="linhaB"><button class="btn" id="comecar" type="button">Começar a apresentação <i class="ph-bold ph-arrow-down"></i></button><a class="btn s" href="#agendar">Agendar análise gratuita</a></div>
-  </div></div></section>
+  <section class="abre" id="inicio"><i class="parada pa1"></i><i class="parada pa2"></i><div class="abreF">
+    <div class="vid vA"><video muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" data-v="gota"></video></div>
+    <div class="vid vB"><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-v="fundo"></video></div>
+    <div class="abreT">
+      <h1>A saúde da família começa pela água</h1>
+      <p class="lead">Vocês escolhem a comida, a escola e o médico. Hoje, vamos olhar juntos para a água que entra em casa todos os dias.</p>
+      <div class="linhaB"><button class="btn" id="comecar" type="button">Começar a apresentação <i class="ph-bold ph-arrow-down"></i></button><a class="btn s" href="#agendar">Agendar análise gratuita</a></div>
+      <div class="idi" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div>
+    </div>
+    <div class="abreU"><h2>Cristalina não quer dizer pura</h2><p>Chumbo, nitrato e PFAS não têm cor, cheiro nem gosto. Por isso a gente mede.</p></div>
+    <button type="button" id="abreP" aria-label="Pausar o vídeo"><i class="ph-bold ph-pause"></i></button>
+  </div></section>
 
   <section class="palco" id="historia" data-cena="cano"></section>
   <section class="palco" id="raiox" data-cena="raiox"></section>
@@ -192,7 +200,7 @@
   <p class="aviso">Pode preencher só um nome. Os dados da visita ficam na ficha da família.</p>
   <button class="btn cheio" value="ok">Continuar</button></form></dialog>
 
-<script src="/js/traducoes.js?v=7c77850d"></script>
+<script src="/js/traducoes.js?v=3be04526"></script>
 <script src="/js/idioma.js?v=25d2b510"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script src="/js/cena.js?v=423844fe"></script>
@@ -202,7 +210,8 @@
 <script src="/js/simulador.js?v=0c560429"></script>
 <dialog id="dlgFicha" aria-labelledby="ficT"></dialog>
 <script src="/js/crm.js?v=be2329c2"></script>
-<script src="/js/app.js?v=e795907e"></script>
+<script src="/js/app.js?v=287a2936"></script>
 <script src="/js/analise.js?v=85a8e141"></script>
+<script src="/js/abre.js?v=c7bc1c93"></script>
 </body>
 </html>

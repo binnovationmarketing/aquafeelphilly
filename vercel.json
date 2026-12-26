@@ -93,7 +93,7 @@
   ],
   "headers": [
     {
-      "source": "/(img|icons|film)/(.*)",
+      "source": "/(img|icons|film|video)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
