@@ -13,7 +13,7 @@ const Fotos = (() => {
 
 /* ---------- repouso de 20 minutos: conta pela hora, mesmo se a tela mudar ---------- */
 const Repouso = (() => {
-  const T = 12e5; let ac = null, som = 0, trava = null, pronto = null; const el = document.createElement('button'); el.type = 'button'; el.id = 'rep'; el.hidden = true; document.body.appendChild(el);
+  const T = 12e5; let ac = null, som = 0, trava = null, pronto = null; const el = document.createElement('button'); el.type = 'button'; el.id = 'rep'; el.hidden = true; document.getElementById('familia').before(el);
   const falta = () => S.rep ? Math.max(0, S.rep + T - Date.now()) : 0, fmtT = ms => { const s = Math.ceil(ms / 1000); return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; };
   const bipe = () => { try { const t0 = ac.currentTime; [0, .22, .44].forEach((d, i) => { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = [880, 1100, 1320][i]; g.gain.setValueAtTime(.0001, t0 + d); g.gain.exponentialRampToValueAtTime(.5, t0 + d + .02); g.gain.exponentialRampToValueAtTime(.0001, t0 + d + .2); o.connect(g).connect(ac.destination); o.start(t0 + d); o.stop(t0 + d + .22); }); } catch (e) {} navigator.vibrate?.([300, 120, 300]); };
   const prende = async () => { try { trava = await navigator.wakeLock?.request('screen'); } catch (e) {} };

@@ -89,7 +89,7 @@ const CICLO = [
  ['Desce para os filtros', 'A água atravessa antracito, areia e cascalho. O que ainda é sólido fica preso nas camadas.', 0],
  ['Passa pelo carvão ativado', 'Muitas estações usam carvão para reduzir gosto, odor e parte dos químicos. O carvão também cansa e precisa ser trocado.', 0],
  ['Volta a receber minerais', 'Cal e outros minerais acertam o pH. Isso deixa a água menos agressiva com os canos.', 0],
- ['A análise final', 'Turbidez, cloro, pH e bactérias são conferidos o dia todo. Aqui a água é potável. Ela sai da estação pronta para beber.', 0],
+ ['A análise final', 'Turbidez, cloro, pH e bactérias são conferidos o dia todo. Aqui a água é potável. É a mesma água do rio, reciclada, e agora ela entra nos canos da rua.', 0],
  ['Mas falta voltar para casa', 'São quilômetros de cano com ferrugem, crosta e corrosão. No caminho, a água pode levar partículas de ferro, chumbo e outros metais até a sua porta.', 0],
  ['E chega de novo à sua torneira', 'É uma água reciclada. A mesma água é usada, tratada e distribuída outra vez, sem parar. O último filtro dessa viagem pode ser a sua casa.', 'cano']
 ];
