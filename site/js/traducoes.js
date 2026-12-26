@@ -1377,6 +1377,7 @@ const TRAD = {
 "Faltam {0} dias. O botão para marcar aparece 30 dias antes.": ["Faltan {0} días. El botón para agendar aparece 30 días antes.", "{0} days to go. The scheduling button shows up 30 days before."],
 "Nível anotado. Obrigado.": ["Nivel anotado. Gracias.", "Level saved. Thank you."],
 "Primeiro ciclo do sal (dias)": ["Primer ciclo de sal (días)", "First salt cycle (days)"],
+"A instalação é por nossa conta. Para vocês, fica cuidar do sal do tanque, e nós avisamos a hora.": ["La instalación corre por nuestra cuenta. A ustedes les queda cuidar la sal del tanque, y nosotros avisamos el momento.", "Installation is on us. You take care of the salt in the tank, and we tell you when."],
 "Falta só enviar": ["Solo falta enviar", "One last step: send it"],
 "Escrevemos a mensagem com os seus dados. Abra, confira e toque em enviar. Respondemos para confirmar o dia e o horário.": ["Escribimos el mensaje con sus datos. Ábralo, revíselo y toque enviar. Respondemos para confirmar el día y la hora.", "We wrote the message with your details. Open it, check it and tap send. We reply to confirm the day and time."],
 "Enviar pelo WhatsApp": ["Enviar por WhatsApp", "Send on WhatsApp"],
