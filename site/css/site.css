@@ -222,6 +222,11 @@ input[type=tel],input[type=email],input[type=date]{width:100%;min-height:56px;bo
 .lojas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}.lojas a{display:flex;gap:18px;align-items:center;padding:16px 20px;border-radius:28px;box-shadow:var(--alto3);color:var(--tinta);text-decoration:none}.lojas a:active{box-shadow:var(--poco2)}.lojas img{width:74px;height:100px;object-fit:contain;mix-blend-mode:multiply;flex:none}.lojas small{display:block;font-size:14.5px;color:var(--mudo)}.lojas .ver{color:var(--azul);font-weight:500;margin-top:6px}
 #agendar .lista{margin:0}#agendar .g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
 
+/* sem placa 3D: fotos no lugar das cenas */
+.sem3d #raiox .quadro{background:url(../img/casa.webp) 70% 60%/cover no-repeat;margin:0 calc(-1*max(18px,5vw));padding-left:max(18px,5vw);padding-right:max(18px,5vw)}
+.sem3d #cozinha .quadro{background:url(../img/coz2.webp) 70% 40%/cover no-repeat;margin:0 calc(-1*max(18px,5vw));padding-left:max(18px,5vw);padding-right:max(18px,5vw)}
+.sem3d #torneira .quadro{background:url(../img/coz1.webp) 85% 50%/cover no-repeat;margin:0 calc(-1*max(18px,5vw));padding-left:max(18px,5vw);padding-right:max(18px,5vw)}
+.sem3d #sistema .quadro{background:url(../img/tanques.webp) 80% 50%/cover no-repeat;margin:0 calc(-1*max(18px,5vw));padding-left:max(18px,5vw);padding-right:max(18px,5vw)}
 /* raio X, corpo, garrafas, análise */
 #raiox .quadro{min-height:150svh}
 #ciclo .quadro,#sistema .quadro{min-height:112svh}@media(max-width:859px){#raiox .quadro,#ciclo .quadro,#sistema .quadro{min-height:100svh}}
