@@ -158,7 +158,7 @@ $('#formFam').onsubmit = () => { S.esposa = $('#nEsposa').value.trim(); S.esposo
 $('#dlgFam').addEventListener('close', () => { aoNome && aoNome(); aoNome = null; });
 $('#comecar').onclick = () => { const v = () => $('#raiox').scrollIntoView(); v(); };
 $('#menu').onclick = () => { const m = $('#menuL'); m.hidden = !m.hidden; $('#menu').setAttribute('aria-expanded', !m.hidden); };
-document.addEventListener('click', e => { if (!e.target.closest('#menu,.subm>summary')) { $('#menuL').hidden = true; $('#menu').setAttribute('aria-expanded', false); } });
+document.addEventListener('click', e => { if (!e.target.closest('#menu,.subm>summary,#menuL [data-nv=nova],#menuL :disabled')) { $('#menuL').hidden = true; $('#menu').setAttribute('aria-expanded', false); } });
 
 /* ---------- laboratório ---------- */
 let est = 'antes', gotas = 3, peleMin = 10, peleTrat = false;

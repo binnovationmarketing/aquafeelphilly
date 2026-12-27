@@ -3,7 +3,7 @@
   const doc = document, topo = $('#topo'), BS = () => typeof Base === 'undefined' ? null : Base, eq = () => BS() && !BS().casa, casa = () => BS() && BS().casa;
   /* ---------- barra das telas ---------- */
   const b = doc.createElement('div'); b.id = 'nav2'; b.hidden = true; b.innerHTML = `<button type="button" class="vd" data-nv="volta">${ic('arrow-left')}<span>Voltar</span></button><button type="button" class="vd" data-nv="nova">${ic('flask')}<span>Nova análise</span></button><button type="button" class="vd" data-nv="sair">${ic('sign-out')}<span>Sair</span></button>`; doc.body.appendChild(b);
-  const poeB = () => { b.hidden = !modo || casa(); doc.documentElement.dataset.modo = modo || 'venda'; };
+  const poeB = () => { b.hidden = !modo || casa() || eq() && modo === 'analista'; /* soPainel */ if (eq()) b.querySelector('[data-nv=sair]')?.remove(); doc.documentElement.dataset.modo = modo || 'venda'; };
   function volta() {
     if (modo === 'fechamento' && aberta) { if (S.passo > 0) { S.passo--; salva(); fecha(); } else location.hash = Object.keys(S.feitas).length ? '#laboratorio' : '#analista'; return; }
     if (modo === 'laboratorio' && aberta) { if (est === 'depois') { est = 'antes'; lab(1); } else if (S.lab >= 0) { S.lab--; salva(); lab(1); } else location.hash = '#analista'; return; }
@@ -22,7 +22,7 @@
   const texto = () => { const o = S.onde; if (!o) return ''; if (o.k === 'fechamento') return t`Etapa ${S.passo + 1} de ${FE.length}`; if (o.k === 'laboratorio') return S.lab >= 0 && S.lab < PROVAS.length ? t(PROVAS[S.lab].nome) : t('Provas'); return t(NOME[o.id] || 'Apresentação'); };
   function demo() { const o = S.onde; $('#dlgFam').close(); if (!o) return; if (o.k !== 'v') { if (location.hash === '#' + o.k) rota(); else location.hash = '#' + o.k; return; } const vai = () => { const s = doc.getElementById(o.id); if (!s) return; const r = s.getBoundingClientRect(); scrollTo({ top: scrollY + r.top + r.height * o.y, behavior: 'instant' }); rola(); }; if (modo) { location.hash = '#' + o.id; setTimeout(vai, 180); } else vai(); }
   const fam = $('#formFam'), cx = doc.createElement('div'); cx.id = 'volD'; fam.prepend(cx);
-  const pe = doc.createElement('div'); pe.className = 'volP'; pe.innerHTML = `<button type="button" class="vd" data-nv="nova">${ic('flask')}<span>Nova análise</span></button><button type="button" class="vd" data-nv="sair">${ic('sign-out')}<span>Sair</span></button>`; fam.append(pe);
+  const pe = doc.createElement('div'); pe.className = 'volP'; pe.innerHTML = `<button type="button" class="vd" data-nv="nova">${ic('flask')}<span>Nova análise</span></button><button type="button" class="vd" data-nv="sair">${ic('sign-out')}<span>Sair</span></button>`; if (eq()) pe.querySelector('[data-nv=sair]').remove(); fam.append(pe);
   const abre0 = abreFam; abreFam = f => { const o = S.onde && !f; cx.innerHTML = o ? `<button type="button" class="metal" data-nv="demo">${ic('play-circle')}<span><b>${t('Voltar para a Demo')}</b><small>${esc(texto())}</small></span></button>` : ''; pe.hidden = !!f; abre0(f); if (o) cx.firstChild.focus(); }; $('#familia').onclick = () => abreFam();
   const rota0 = rota; rota = () => { rota0(); poeB(); if ((modo === 'laboratorio' || modo === 'fechamento') && aberta) { S.onde = { k: modo }; salva(); } };
   removeEventListener('hashchange', rota0); addEventListener('hashchange', rota); poeB();

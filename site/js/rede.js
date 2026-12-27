@@ -65,6 +65,8 @@ window.Rede = (() => {
       if (e.target.closest('#toS')) { try { await Base.rpc('equipe_torneio', { p: { nome: $('#toN').value, ini: $('#toI').value, fim: $('#toF').value, premios: [...el.querySelectorAll('[data-tp]')].map(i => i.value), mes: [...el.querySelectorAll('[data-tm]')].map(i => i.value) } }); $('#toM').textContent = 'Salvo. Já aparece na Arena.'; } catch (y) { $('#toM').textContent = 'Não consegui salvar. Tente de novo.'; } return; }
       const x = e.target.closest('[data-ac]'); if (!x) return; if (x.dataset.ac === 'nao' && !x.dataset.c) { x.dataset.c = 1; x.textContent = 'Toque de novo para confirmar'; return; } x.disabled = true; try { escolaE(await Base.rpc('equipe_aluno', { p_emb: x.dataset.e, p_trilha: x.dataset.t, p_acao: x.dataset.ac })); } catch (y) { x.disabled = false; $('#rsM').textContent = 'Não consegui salvar. Tente de novo.'; } };
   }
+  /* menu próprio do portal do analista */
+  document.addEventListener('click', e => { const p = e.target.closest('#menuL [data-pa]'), n = e.target.closest('#menuL [data-nv=nova]'); if (p) { Crm.aba = p.dataset.pa; if (location.hash === '#analista') rota(); else location.hash = '#analista'; $('#modoAna').scrollTo?.(0, 0); scrollTo(0, 0); } if (e.target.closest('#menuL [data-pi]')) location.hash = '#inicio'; if (n) setTimeout(() => { if (!n.classList.contains('arma')) $('#menuL').hidden = true; }); });
   document.addEventListener('click', e => { const b = e.target.closest('[data-conv]'); if (b) convida(Crm.todos[b.dataset.conv], b.parentNode.querySelector('.cvO')); });
   return { eq, visitas, embs, arvore, escolaE };
 })();
