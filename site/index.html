@@ -14,7 +14,7 @@
 <link rel="icon" href="/img/gota-azul.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css">
-<link rel="stylesheet" href="/css/site.css?v=653bd98b">
+<link rel="stylesheet" href="/css/site.css?v=e9445bbb">
 <script>if (/[#&](access_token|error_description)=/.test(location.hash)) location.replace("/equipe" + location.hash)</script>
 </head>
 <body>
@@ -25,12 +25,12 @@
 <header id="topo">
   <a class="marca" href="#inicio"><img src="/img/gota-azul.png" alt="">
     <span>Aquafeel Philly<small>Water &amp; Health</small></span></a>
-  <nav aria-label="Principal"><a href="#agendar">Agendar análise</a><a href="#ciclo">Reciclagem</a><a href="#historia">História</a><a href="#agua-local">Água local</a><a href="#torneira">Análise</a><a href="#sistema">Programa</a></nav>
+  <nav aria-label="Principal"><a href="#agendar">Agendar análise</a><a href="#raiox">A sua casa</a><a href="#agua-local">Água local</a><a href="#ciclo">Reciclagem</a><a href="#sistema">Programa</a><a href="/portal">Cliente</a><a href="/equipe">Analista</a></nav>
   <div class="idi seg topoI" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">PT</button><button type="button" data-l="es" lang="es">ES</button><button type="button" data-l="en" lang="en">EN</button></div>
   <button id="familia" type="button" hidden><i class="ph-bold ph-users" aria-hidden="true"></i><span>Nome da família</span></button>
   <button id="menu" type="button" aria-label="Abrir menu" aria-expanded="false"><i class="ph-bold ph-list"></i></button>
 </header>
-<div id="menuL" hidden><div class="idi seg" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div><a href="#ciclo">Caminho da água</a><a href="#historia">História</a><a href="#raiox">A água na sua casa</a><a href="#cozinha">A água na cozinha</a><a href="#agua-local">Água local</a><a href="#agendar">Agendar análise</a><a href="#agua-local">Contaminantes do meu ZIP</a><a href="#corpo">O que faz no corpo</a><a href="#numeros">Números da região</a><a href="#guardiao">Cuidado da família</a><a href="#contaminantes">Contaminantes</a><a href="#torneira">Análise</a><a href="#sistema">Programa</a><button type="button" data-abre="analise">Análise gratuita</button></div>
+<div id="menuL" hidden><div class="idi seg" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div><button type="button" data-abre="analise">Marcar análise gratuita</button><a href="#raiox">A água na sua casa</a><a href="#agua-local">Água do meu ZIP</a><a href="#torneira">Começar a análise</a><a href="#ciclo">Reciclagem</a><details class="subm"><summary>Aprender sobre a água</summary><a href="#historia">História dos canos</a><a href="#casa">A casa por dentro</a><a href="#cozinha">A água na cozinha</a><a href="#corpo">A água e o corpo</a><a href="#garrafas">Gastos com água e sabão</a><a href="#sistema">O programa</a></details><a href="/portal">Portal do cliente</a><a href="/equipe">Portal do analista</a></div>
 
 <main id="venda">
   <section class="abre" id="inicio"><i class="parada pa1"></i><i class="parada pa2"></i><div class="abreF">
@@ -48,10 +48,10 @@
 
   
 
-  <section class="palco" id="ciclo" data-cena="ciclo"></section>
-  <section class="palco" id="historia" data-cena="cano"></section>
+  <section data-tela="reciclagem" class="palco" id="ciclo" data-cena="ciclo"></section>
+  <section data-tela="canos" class="palco" id="historia" data-cena="cano"></section>
   <section class="palco" id="raiox" data-cena="raiox"></section>
-  <section class="palco" id="cozinha" data-cena="cozinha"></section>
+  <section data-tela="cozinha" class="palco" id="cozinha" data-cena="cozinha"></section>
 
   <section class="faixa parada" id="numeros"><div class="miolo">
     <h2>Os números da nossa região</h2>
@@ -60,7 +60,7 @@
     <p class="aviso" style="margin-top:26px">A água sai da estação dentro da lei. Esses números falam da região, não da sua torneira. Para saber dela, só testando.</p>
   </div></section>
 
-  <section class="faixa ce parada" id="guardiao"><div class="miolo">
+  <section data-tela="gastos" class="faixa ce parada" id="guardiao"><div class="miolo">
     <h2>Quem cuida da saúde dessa casa?</h2>
     <p class="lead">A cidade cuida da água até a rua. Do portão para dentro, a responsabilidade é de quem mora. Quem é você nessa família? Pode marcar mais de um.</p>
     <div class="abas" id="abasGuarda"></div>
@@ -75,22 +75,22 @@
     <details class="maisE"><summary>Ver os dados por estado</summary><div class="abas" id="abasEstado"></div><div class="estado" id="estado" aria-live="polite"></div></details>
   </div></section>
 
-  <section class="palco" id="corpo" data-cena="corpo"><div class="quadro parada"><div class="papel" id="corpoP" aria-live="polite"></div></div></section>
+  <section data-tela="saude" class="palco" id="corpo" data-cena="corpo"><div class="quadro parada"><div class="papel" id="corpoP" aria-live="polite"></div></div></section>
 
-  <section class="palco" id="ferver" data-cena="panela"><div class="quadro parada"><div class="papel">
+  <section data-tela="saude" class="palco" id="ferver" data-cena="panela"><div class="quadro parada"><div class="papel">
     <h2>Ferver a água resolve?</h2>
     <p class="lead" id="feT" aria-live="polite"></p>
     <div class="lr"><label for="feR">Água que já evaporou</label><output id="feO"></output></div><input type="range" id="feR" min="0" max="100" step="1" value="0">
     <ul class="lista fe"><li><i class="ph-bold ph-check-circle"></i><span><b>Mata bactérias.</b> Se a cidade mandar ferver, ferva.</span></li><li><i class="ph-bold ph-arrow-up"></i><span><b>Joga vapor no ar.</b> Subprodutos do cloro saem da água e a família respira parte deles. Abra a janela.</span></li><li><i class="ph-bold ph-x-circle"></i><span><b>Não tira metal, nitrato nem PFAS.</b> A água vai embora e eles ficam.</span></li><li><i class="ph-bold ph-stack"></i><span><b>Cálcio vira crosta.</b> Parte gruda na panela. O magnésio quase todo fica na comida.</span></li></ul>
   </div></div></section>
 
-  <section class="faixa parada" id="fonte"><div class="miolo">
+  <section data-tela="programa" class="faixa parada" id="fonte"><div class="miolo">
     <h2>De onde vem a água da sua casa?</h2>
     <p class="lead">Cada fonte pede um cuidado diferente. Escolha a de vocês.</p>
     <div class="abas" id="abasFonte"></div><div class="trio" id="fonteC" aria-live="polite"></div>
   </div></section>
 
-  <section class="faixa parada" id="contaminantes"><div class="miolo">
+  <section data-tela="saude" class="faixa parada" id="contaminantes"><div class="miolo">
     <h2>O que a EPA controla na água, e por quê</h2>
     <p class="lead">A lista oficial tem mais de 90 contaminantes. Toque em um efeito para ver quais deles a EPA associa a esse problema.</p>
     <div class="abas" id="abasEfeito"></div>
@@ -103,13 +103,13 @@
 
   
 
-  <section class="palco" id="garrafas" data-cena="garagem"><div class="quadro parada"><div class="papel">
+  <section data-tela="gastos" class="palco" id="garrafas" data-cena="garagem"><div class="quadro parada"><div class="papel">
     <h2>Quanto plástico passa pela sua casa?</h2>
     <p class="lead">Quantas garrafinhas cada um bebe por dia? O monte ao lado é o que vocês carregam em um mês.</p>
     <div id="garC"></div>
   </div></div></section>
 
-  <section class="palco" id="dinheiro" data-cena="lar"><div class="quadro parada"><div class="papel">
+  <section data-tela="gastos" class="palco" id="dinheiro" data-cena="lar"><div class="quadro parada"><div class="papel">
     <h2>Onde o dinheiro de vocês fica melhor?</h2>
     <p class="lead">Fardos de água, sabão de roupa, amaciante, detergente, limpa-vidros, multiuso, shampoo. Todo mês a mesma lista, a vida toda.</p>
     <div id="dinC"></div>
@@ -131,9 +131,9 @@
     <button class="btn" type="button" data-abre="analise" style="margin-top:34px"><i class="ph-bold ph-calendar-check"></i> Quero minha análise</button>
   </div></section>
 
-  <section class="palco" id="sistema" data-cena="tanque"></section>
+  <section data-tela="programa" class="palco" id="sistema" data-cena="tanque"></section>
 
-  <section class="faixa parada" id="programa"><div class="miolo">
+  <section data-tela="programa" class="faixa parada" id="programa"><div class="miolo">
     <h2>O programa completo</h2>
     <p class="lead">Tratamento para a casa toda, água de beber na cozinha e produtos de limpeza para a família.</p>
     <img src="/img/programa.jpg" alt="Sistema Aquafeel, osmose reversa e linha Pure Selects" width="1122" height="908" loading="lazy" style="width:100%;border-radius:22px;margin-top:30px;max-height:640px;object-fit:cover">
@@ -149,7 +149,7 @@
     </div>
   </div></section>
 
-  <section class="faixa parada" id="decidir"><div class="miolo">
+  <section data-tela="programa" class="faixa parada" id="decidir"><div class="miolo">
     <h2>Quatro perguntas antes de dizer sim</h2>
     <p class="lead">Uma decisão boa para a família aguenta qualquer pergunta. Façam todas.</p>
     <div class="passos" id="decC"></div>
@@ -158,6 +158,8 @@
   </div></section>
 
 
+
+  <section class="faixa parada" id="aprender"><div class="miolo"><h2>Quer entender melhor?</h2><p class="lead">Escolha um tema. Cada um abre em uma tela própria, com a animação completa.</p><div class="temas"><a href="#ciclo"><i class="ph-bold ph-recycle"></i><span><b>Reciclagem da água</b><small>Do ralo ao rio, e do rio à torneira.</small></span></a><a href="#historia"><i class="ph-bold ph-pipe"></i><span><b>História dos canos</b><small>De 1801 até a sua rua.</small></span></a><a href="#casa"><i class="ph-bold ph-house-line"></i><span><b>A casa por dentro</b><small>Cano, aquecedor, roupa, louça e banho.</small></span></a><a href="#cozinha"><i class="ph-bold ph-hand-heart"></i><span><b>A água na cozinha</b><small>A fruta, a mão e quem confia em você.</small></span></a><a href="#corpo"><i class="ph-bold ph-heartbeat"></i><span><b>A água e o corpo</b><small>O que a EPA associa a cada contaminante.</small></span></a><a href="#garrafas"><i class="ph-bold ph-coins"></i><span><b>Gastos com água e sabão</b><small>Garrafas, galões e limpeza.</small></span></a><a href="#sistema"><i class="ph-bold ph-drop-half-bottom"></i><span><b>O programa</b><small>O sistema por dentro e as garantias.</small></span></a></div></div></section>
 
   <section class="faixa parada" id="duvidas"><div class="miolo"><h2>Perguntas que todo mundo faz</h2><div id="faq" style="margin-top:22px"></div>
     <div class="linhaB" style="margin-top:32px"><a class="btn" href="#agendar">Agendar análise gratuita</a></div></div></section>
@@ -172,6 +174,7 @@
     <button class="btn cheio"><i class="ph-bold ph-calendar-plus"></i> Pedir minha análise</button><p class="aviso" id="agM" aria-live="polite"></p></form>
     <div id="agF" class="fic" tabindex="-1" hidden><i class="ph-bold ph-paper-plane-tilt bola"></i><h3 style="font-size:26px">Falta só enviar</h3><p>Escrevemos a mensagem com os seus dados. Abra, confira e toque em enviar. Respondemos para confirmar o dia e o horário.</p><a class="btn cheio" id="agW" target="_blank" rel="noopener"><i class="ph-bold ph-whatsapp-logo"></i> <span>Enviar pelo WhatsApp</span></a><a class="btn s cheio" id="agS"><i class="ph-bold ph-chat-text"></i> <span>Enviar por mensagem de texto</span></a><button class="link" type="button" id="agV">Corrigir meus dados</button></div></div>
   </div></section>
+  <section class="faixa ce parada" id="fimT" data-tela="fim"><div class="miolo"><h2>E a água da sua casa?</h2><p class="lead">A análise é gratuita, feita na sua cozinha, em cerca de uma hora.</p><div class="linhaB"><a class="btn" href="#agendar"><i class="ph-bold ph-calendar-check"></i> <span>Quero minha análise</span></a><a class="btn s" id="fimP" href="#aprender"></a></div><a class="link" href="#inicio" style="display:inline-block;margin-top:18px">Voltar à página principal</a></div></section>
 </main>
 
 <div class="modo" id="modoLab" hidden><div class="pain"><div class="papel" id="lab"></div></div></div>
@@ -202,19 +205,20 @@
   <p class="aviso">Pode preencher só um nome. Os dados da visita ficam na ficha da família.</p>
   <button class="btn cheio" value="ok">Continuar</button></form></dialog>
 
-<script src="/js/traducoes.js?v=b209de49"></script>
+<script src="/js/traducoes.js?v=7801cbcd"></script>
 <script src="/js/idioma.js?v=25d2b510"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
-<script src="/js/cena.js?v=e2cdb6b9"></script>
+<script src="/js/cena.js?v=277fae75"></script>
 <script src="/js/dados.js?v=dd7efd59"></script>
 <script src="/js/epa.js?v=58349364"></script>
 <script src="/js/agua.js?v=aebf1fe0"></script>
 <script src="/js/simulador.js?v=0c560429"></script>
 <dialog id="dlgFicha" aria-labelledby="ficT"></dialog>
-<script src="/js/crm.js?v=922d17cb"></script>
+<script src="/js/crm.js?v=57e4c9f2"></script>
+<script src="/js/rede.js?v=ed310c99"></script>
 <script src="/js/fotos.js?v=47a28237"></script>
-<script src="/js/app.js?v=70cd995b"></script>
-<script src="/js/analise.js?v=c71328fe"></script>
+<script src="/js/app.js?v=872a2947"></script>
+<script src="/js/analise.js?v=9c83ba66"></script>
 <script src="/js/ondas.js?v=8902ea66"></script>
 <script src="/js/abre.js?v=e2f58621"></script>
 <script src="/js/legenda.js?v=90229630"></script>

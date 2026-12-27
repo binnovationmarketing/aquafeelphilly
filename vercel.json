@@ -11,6 +11,11 @@
       "permanent": false
     },
     {
+      "source": "/z/:slug",
+      "destination": "/?ref=:slug#agua-local",
+      "permanent": false
+    },
+    {
       "source": "/t/:slug",
       "destination": "/?ref=:slug#agendar",
       "permanent": false
@@ -76,7 +81,7 @@
       "permanent": false
     },
     {
-      "source": "/portal/:x*",
+      "source": "/portal/:x+",
       "destination": "/",
       "permanent": false
     },
@@ -99,11 +104,15 @@
     {
       "source": "/casa",
       "destination": "/casa.html"
+    },
+    {
+      "source": "/portal",
+      "destination": "/portal.html"
     }
   ],
   "headers": [
     {
-      "source": "/(equipe|casa)(.*)",
+      "source": "/(equipe|casa|portal)(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
