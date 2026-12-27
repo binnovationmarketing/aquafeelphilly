@@ -13,7 +13,7 @@
   document.addEventListener('pointerdown', e => { const b = e.target.closest('button,.bt'); if (b) mola(b); }, { passive: true });
   const idi = () => `<div class="idi" role="group">${['PT', 'ES', 'EN'].map((x, i) => `<button type="button" data-l="${i}" aria-pressed="${i === L}">${x}</button>`).join('')}</div>`;
   /* ---------- entrada ---------- */
-  const topo = () => `<header class="tp"><img src="/img/gota-azul.png" alt="" width="34"><b>Aquafeel Philly<small>${t('tit')}</small></b>${idi()}</header>`;
+  const topo = () => `<header class="tp"><img class="selo" src="/img/selo.webp" alt="" width="46" height="46"><b>Aquafeel Philly<small>${t('tit')}</small></b>${idi()}</header>`;
   async function convite(tok) {
     let c = null; try { c = await rpc('emb_convite', { p_token: tok }); } catch (e) { return entra(t('eNet')); } if (!c) return entra(t('eConv')); if (!le('af-emb-i', null)) L = Math.max(0, ['pt', 'es', 'en'].indexOf(c.idioma));
     const desenha = () => { app.className = 'fora'; app.innerHTML = `${topo()}<section class="vd heroi"><h1>${t(c.aluno ? 'cvaT' : 'convT')}</h1><p>${c.aluno ? t('cvaP', esc(c.nome)) : t('convP', esc(c.nome), usd(c.cfg.valor))}</p><ol class="ps" ${c.aluno ? 'hidden' : ''}>${[1, 2, 3].map(i => `<li>${ic(['', 'address-book', 'paper-plane-tilt', 'wallet'][i])}<span><b>${t('p' + i)}</b><small>${t('p' + i + 'b')}</small></span></li>`).join('')}</ol></section>
