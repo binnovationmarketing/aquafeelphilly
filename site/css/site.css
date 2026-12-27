@@ -375,5 +375,6 @@ input[type=tel],input[type=email],input[type=password],input[type=date]{width:10
 #rotulos span{transition:opacity .25s}#rotulos span.sob{opacity:0;pointer-events:none}
 .quadro .papel{background:linear-gradient(155deg,#ffffffd1,#f1f6fbb8 45%,#ffffffc7)!important}.quadro .papel p,.quadro .papel .lead{color:#16243a}
 @media(min-width:860px){.modo .pain{padding-right:90px;margin-right:-60px}}
+@media(max-width:1100px){#topo #somB{margin-left:auto}#topo #somB~*{margin-left:0}}
 
 @media(min-width:900px){.topoI{display:flex!important}}
