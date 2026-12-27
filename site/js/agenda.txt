@@ -1,0 +1,66 @@
+/* Aquafeel Philly: agenda, confirmação por e-mail e avisos no celular.
+   Cole este código em script.google.com, com a conta do Google que tem a sua agenda. */
+const CHAVE = '@@CHAVE@@';
+const FUSO = 'America/New_York';
+
+/* rode esta função uma vez para o Google pedir a permissão */
+function autorizar() {
+  CalendarApp.getDefaultCalendar().getName();
+  MailApp.getRemainingDailyQuota();
+}
+
+function doPost(e) {
+  let p = {};
+  try { p = JSON.parse(e.postData.contents); } catch (x) {}
+  if (p.chave !== CHAVE) return responde({ ok: false });
+  const trava = LockService.getScriptLock();
+  trava.waitLock(20000);
+  const feitos = [];
+  try {
+    (p.itens || []).forEach(i => {
+      try {
+        if (i.tipo === 'agenda') marca(i.dados);
+        if (i.tipo === 'cancela') cancela(i.dados);
+        if (i.tipo === 'aviso') MailApp.sendEmail(Session.getEffectiveUser().getEmail(), i.dados.titulo, i.dados.texto + '\n\nhttps://aquafeelphilly.com/equipe');
+        feitos.push(i.id);
+      } catch (x) { console.error(i.tipo, x); }
+    });
+  } finally { trava.releaseLock(); }
+  return responde({ ok: true, feitos: feitos });
+}
+
+function marca(d) {
+  const memo = PropertiesService.getScriptProperties(), agenda = CalendarApp.getDefaultCalendar();
+  const ini = new Date(d.quando), fim = new Date(ini.getTime() + 60 * 60000);
+  const nomes = [d.esposa, d.esposo].filter(Boolean).join(' e ') || 'Família';
+  const titulo = 'Análise de água: ' + nomes;
+  const texto = ['Mulher: ' + (d.esposa || 'não informado'), 'Homem: ' + (d.esposo || 'não informado'), 'Telefone: ' + (d.fone || ''), d.fone2 ? 'Outro telefone: ' + d.fone2 : '', d.email ? 'E-mail: ' + d.email : '', d.analista ? 'Analista: ' + d.analista : '', '', 'Ficha: https://aquafeelphilly.com/equipe'].filter((x, i) => x || i === 6).join('\n');
+  let ev = null;
+  const id = memo.getProperty(d.id);
+  if (id) { try { ev = agenda.getEventById(id); } catch (x) {} }
+  if (ev) { ev.setTime(ini, fim); ev.setTitle(titulo); ev.setLocation(d.end || ''); ev.setDescription(texto); }
+  else { ev = agenda.createEvent(titulo, ini, fim, { location: d.end || '', description: texto }); ev.addPopupReminder(60); ev.addPopupReminder(720); memo.setProperty(d.id, ev.getId()); }
+  if (d.manda && d.email && memo.getProperty('m' + d.id) !== d.quando) { confirma(d, ini); memo.setProperty('m' + d.id, d.quando); }
+}
+
+function cancela(d) {
+  const memo = PropertiesService.getScriptProperties(), id = memo.getProperty(d.id);
+  if (!id) return;
+  try { CalendarApp.getDefaultCalendar().getEventById(id).deleteEvent(); } catch (x) {}
+  memo.deleteProperty(d.id);
+}
+
+function confirma(d, ini) {
+  const loc = { pt: 'pt-BR', es: 'es-US', en: 'en-US' }[d.idioma] || 'pt-BR';
+  const dia = ini.toLocaleString(loc, { timeZone: FUSO, weekday: 'long', day: 'numeric', month: 'long' });
+  const hora = ini.toLocaleString('en-US', { timeZone: FUSO, hour: 'numeric', minute: '2-digit' });
+  const n = [d.esposa, d.esposo].filter(Boolean).join(d.idioma === 'en' ? ' and ' : d.idioma === 'es' ? ' y ' : ' e ');
+  const T = {
+    pt: ['Sua análise de água está marcada', `Olá, ${n}!\n\nA análise de água gratuita está marcada para ${dia}, às ${hora}.\nEndereço: ${d.end}\n\nLeva cerca de uma hora, na cozinha. Se precisar mudar o horário, ligue ou mande mensagem para (240) 780-6473.\n\nAquafeel Philly Water & Health\nSomos uma empresa privada. A visita inclui a apresentação dos nossos sistemas.`],
+    es: ['Su análisis de agua está programado', `¡Hola, ${n}!\n\nEl análisis de agua gratuito está programado para el ${dia}, a las ${hora}.\nDirección: ${d.end}\n\nToma cerca de una hora, en la cocina. Si necesita cambiar el horario, llame o escriba al (240) 780-6473.\n\nAquafeel Philly Water & Health\nSomos una empresa privada. La visita incluye la presentación de nuestros sistemas.`],
+    en: ['Your water analysis is scheduled', `Hello, ${n}!\n\nYour free water analysis is scheduled for ${dia} at ${hora}.\nAddress: ${d.end}\n\nIt takes about an hour, in your kitchen. If you need to change the time, call or text (240) 780-6473.\n\nAquafeel Philly Water & Health\nWe are a private company. The visit includes a presentation of our systems.`]
+  }[d.idioma] || null;
+  if (T) MailApp.sendEmail({ to: d.email, subject: T[0], body: T[1], name: 'Aquafeel Philly' });
+}
+
+function responde(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
