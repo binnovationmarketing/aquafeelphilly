@@ -1,5 +1,7 @@
 /* chave em português: [espanhol, inglês] */
 const TRAD = {
+"Fazer a reanálise da água": ["Hacer el reanálisis del agua", "Do the water retest"],
+"Ler o contrato e enviar o resumo": ["Leer el contrato y enviar el resumen", "Read the contract and send the summary"],
 "Enviar o convite do portal": ["Enviar la invitación del portal", "Send the portal invite"],
 "A nota do mercado, por dentro": ["La cuenta del mercado, por dentro", "Inside the grocery receipt"],
 "Água e sabão entram na lista todo mês. Vejam o que vocês pagam e para onde vai cada parte.": ["Agua y jabón entran en la lista cada mes. Vean lo que pagan y a dónde va cada parte.", "Water and soap are on the list every month. See what you pay and where each part goes."],
