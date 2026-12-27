@@ -10,9 +10,9 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/icons/fav-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/icons/fav-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/icons/selo-180.png"><meta name="apple-mobile-web-app-title" content="Aquafeel Philly">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css">
-<link rel="stylesheet" href="/css/site.css?v=db516ad0">
+<link rel="stylesheet" href="/css/site.css?v=5ba2666b">
 <script src="/js/codigo.js?v=72195faf"></script>
-<script src="/js/base.js?v=1c606b2a"></script>
+<script src="/js/base.js?v=a0ade477"></script>
 </head>
 <body>
 <div id="entra"><div class="papel"><img class="selo" src="/img/selo.webp" alt="" width="44"><div id="entraC"></div></div></div>
@@ -78,7 +78,7 @@
   <section data-tela="saude" class="palco" id="ferver" data-cena="panela"><div class="quadro parada"><div class="papel">
     <h2>Ferver a água resolve?</h2>
     <p class="lead" id="feT" aria-live="polite"></p>
-    <div class="lr"><label for="feR">Água que já evaporou</label><output id="feO"></output></div><input type="range" id="feR" min="0" max="100" step="1" value="0">
+    <div class="lr"><label for="feR">Água que já evaporou</label><output id="feO"></output></div><input type="range" id="feR" min="0" max="100" step="1" value="0"><p class="aviso feD"><i class="ph-bold ph-hand-tap"></i> <span>Toque em um ponto para ver como afeta a família e os aparelhos.</span></p>
     <ul class="lista fe"><li><i class="ph-bold ph-check-circle"></i><span><b>Mata bactérias.</b> Se a cidade mandar ferver, ferva.</span></li><li><i class="ph-bold ph-arrow-up"></i><span><b>Joga vapor no ar.</b> Subprodutos do cloro saem da água e a família respira parte deles. Abra a janela.</span></li><li><i class="ph-bold ph-x-circle"></i><span><b>Não tira metal, nitrato nem PFAS.</b> A água vai embora e eles ficam.</span></li><li><i class="ph-bold ph-stack"></i><span><b>Cálcio vira crosta.</b> Parte gruda na panela. O magnésio quase todo fica na comida.</span></li></ul>
   </div></div></section>
 
@@ -147,6 +147,12 @@
     </div>
   </div></section>
 
+  <section data-tela="programa" class="faixa parada" id="recibo"><div class="miolo"><h2>A nota do mercado, por dentro</h2><p class="lead">Água e sabão entram na lista todo mês. Vejam o que vocês pagam e para onde vai cada parte.</p><div id="recC"></div></div></section>
+  <section data-tela="programa" class="faixa ce parada" id="pagamento"><div class="miolo">
+    <h2>O prazo é o máximo do plano, não uma prisão</h2>
+    <p class="lead">A parcela baixa dá folga no mês. Quando sobra, vocês adiantam, e cada dólar adiantado para de gerar juros. A Aqua Finance informa que não cobra multa por quitar antes.</p>
+    <div class="cart" style="margin-top:28px" data-sim="v"></div><div class="vq" id="vqB"></div>
+  </div></section>
   <section data-tela="programa" class="faixa parada" id="decidir"><div class="miolo">
     <h2>Quatro perguntas antes de dizer sim</h2>
     <p class="lead">Uma decisão boa para a família aguenta qualquer pergunta. Façam todas.</p>
@@ -155,11 +161,6 @@
     <p>Deixar como está também é uma escolha. Galão, sabão e produto de limpeza continuam na lista do mercado todo mês.</p></div>
   </div></section>
 
-  <section data-tela="gastos" class="faixa ce parada" id="pagamento"><div class="miolo">
-    <h2>O prazo é o máximo do plano, não uma prisão</h2>
-    <p class="lead">A parcela baixa dá folga no mês. Quando sobra, vocês adiantam, e cada dólar adiantado para de gerar juros. A Aqua Finance informa que não cobra multa por quitar antes.</p>
-    <div class="cart" style="margin-top:28px" data-sim="v"></div>
-  </div></section>
 
   <section class="faixa parada" id="aprender"><div class="miolo"><h2>Quer entender melhor?</h2><p class="lead">Escolha um tema. Cada um abre em uma tela própria, com a animação completa.</p><div class="temas"><a href="#ciclo"><i class="ph-bold ph-recycle"></i><span><b>Reciclagem da água</b><small>Do ralo ao rio, e do rio à torneira.</small></span></a><a href="#historia"><i class="ph-bold ph-pipe"></i><span><b>História dos canos</b><small>De 1801 até a sua rua.</small></span></a><a href="#casa"><i class="ph-bold ph-house-line"></i><span><b>A casa por dentro</b><small>Cano, aquecedor, roupa, louça e banho.</small></span></a><a href="#cozinha"><i class="ph-bold ph-hand-heart"></i><span><b>A água na cozinha</b><small>A fruta, a mão e quem confia em você.</small></span></a><a href="#corpo"><i class="ph-bold ph-heartbeat"></i><span><b>A água e o corpo</b><small>O que a EPA associa a cada contaminante.</small></span></a><a href="#garrafas"><i class="ph-bold ph-coins"></i><span><b>Gastos com água e sabão</b><small>Garrafas, galões e limpeza.</small></span></a><a href="#sistema"><i class="ph-bold ph-drop-half-bottom"></i><span><b>O programa</b><small>O sistema por dentro e as garantias.</small></span></a></div></div></section>
 

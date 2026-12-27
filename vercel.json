@@ -31,6 +31,21 @@
       "permanent": false
     },
     {
+      "source": "/trabalho",
+      "destination": "/carreira",
+      "permanent": false
+    },
+    {
+      "source": "/careers",
+      "destination": "/carreira",
+      "permanent": false
+    },
+    {
+      "source": "/carrera",
+      "destination": "/carreira",
+      "permanent": false
+    },
+    {
       "source": "/intro",
       "destination": "/",
       "permanent": false
@@ -71,11 +86,6 @@
       "permanent": false
     },
     {
-      "source": "/trabalho",
-      "destination": "/",
-      "permanent": false
-    },
-    {
       "source": "/proposal",
       "destination": "/",
       "permanent": false
@@ -112,11 +122,40 @@
     {
       "source": "/a",
       "destination": "/a.html"
+    },
+    {
+      "source": "/kit",
+      "destination": "/kit.html"
+    },
+    {
+      "source": "/c",
+      "destination": "/c.html"
+    },
+    {
+      "source": "/carreira",
+      "destination": "/carreira.html"
+    },
+    {
+      "source": "/aplicacao",
+      "destination": "/aplicacao.html"
     }
   ],
   "headers": [
     {
-      "source": "/(equipe|casa|portal)(.*)",
+      "source": "/(equipe|casa|portal|kit|aplicacao)(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/c",
       "headers": [
         {
           "key": "X-Robots-Tag",
@@ -142,7 +181,7 @@
       ]
     },
     {
-      "source": "/(img|icons|film|video)/(.*)",
+      "source": "/(img|icons|film|video|ocr)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -184,7 +223,7 @@
         },
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob: https://dznjduuyxwndqgrayxgw.supabase.co; media-src 'self' blob: https://dznjduuyxwndqgrayxgw.supabase.co; connect-src 'self' https://dznjduuyxwndqgrayxgw.supabase.co; form-action 'self'; base-uri 'self'; frame-ancestors 'none'"
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; img-src 'self' data: blob: https://dznjduuyxwndqgrayxgw.supabase.co; media-src 'self' blob: https://dznjduuyxwndqgrayxgw.supabase.co; worker-src 'self' blob:; connect-src 'self' https://dznjduuyxwndqgrayxgw.supabase.co; form-action 'self'; base-uri 'self'; frame-ancestors 'none'"
         }
       ]
     }
