@@ -1,5 +1,14 @@
 /* chave em português: [espanhol, inglês] */
 const TRAD = {
+"ZIP da casa": ["ZIP de la casa", "Home ZIP code"],
+"Sem o ZIP, o relatório sai sem os contaminantes da região.": ["Sin el ZIP, el informe sale sin los contaminantes de la región.", "Without the ZIP, the report leaves out local contaminants."],
+"Opcional. Se tirar, ela entra na ficha e no relatório.": ["Opcional. Si la toma, entra en la ficha y en el informe.", "Optional. If you take one, it goes into the record and the report."],
+"Enviar para a família": ["Enviar a la familia", "Send to the family"],
+"Montar o relatório": ["Preparar el informe", "Create the report"],
+"Resultados, água do ZIP com fontes públicas e o novo hábito, em um PDF sem preço. As fotos entram se vocês tiraram.": ["Resultados, agua del ZIP con fuentes públicas y el nuevo hábito, en un PDF sin precio. Las fotos entran si las tomaron.", "Results, ZIP water data with public sources and the new habit, in a PDF with no pricing. Photos are included if you took them."],
+"Relatório enviado.": ["Informe enviado.", "Report sent."],
+"Baixei o arquivo. Anexe na conversa da família.": ["Descargué el archivo. Adjúntelo en el chat de la familia.", "File downloaded. Attach it to the family’s chat."],
+"{0}, aqui está o relatório da análise de água da casa de vocês.": ["{0}, aquí está el informe del análisis de agua de su casa.", "{0}, here is the water test report for your home."],
 "Árvore": ["Árbol", "Tree"],
 "Solução de problemas": ["Solución de problemas", "Troubleshooting"],
 "Embaixadores": ["Embajadores", "Ambassadors"],

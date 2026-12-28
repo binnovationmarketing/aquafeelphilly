@@ -553,5 +553,7 @@ input:is([type=url],[type=search],[type=password],[type=date],[type=time]):not(#
 @media(max-width:859px){html[data-area=equipe] #topo #familia{margin-left:0}html[data-area=equipe] #topo #somB{margin-left:auto}}
 #modoAna .cart .cab{padding-right:0!important}#modoAna .cart .cab>*:first-child{flex:1;min-width:0}#modoAna .cart .cab .link{flex:none;margin:0;padding-inline:0}.pbC #pbA{margin-top:12px}#modoAna details{padding-bottom:18px}
 @media(min-width:860px){html.passoM:not(.foco){--topo:74px}}
+.reS{margin:0 auto 14px;min-height:44px;background:none;border:0;font:600 16px Geist,system-ui;color:#2f3192;text-decoration:underline;cursor:pointer}
+.relB{display:grid;gap:12px}.relB>*{margin:0!important}.relB p{font-weight:400!important;font-size:16px!important;line-height:1.45}.relB:has([data-relm]) [data-rel]{display:none}
 
 .marca img.selo,#topo .marca img.selo{width:48px;height:48px;padding:0;background:none;box-shadow:0 0 0 1px #ffffff59,0 4px 14px #0a1a3a59}#entra .papel img.selo{width:104px;height:104px;padding:0;background:none;box-shadow:none;border-radius:50%;filter:drop-shadow(0 10px 18px #0a1a3a40)}@media(min-width:900px){.topoI{display:flex!important}}
