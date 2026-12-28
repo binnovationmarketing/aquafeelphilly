@@ -1,10 +1,10 @@
 /* chave em português: [espanhol, inglês] */
 const TRAD = {
 "Quem vai à sua casa": ["Quién va a tu casa", "Who comes to your home"],
-"Sou o Rick (Henrique Silva), da Aquafeel Philly. Vou à sua cozinha, faço os testes na sua frente e explico cada resultado. Você decide com calma, sem compromisso.": ["Soy Rick (Henrique Silva), de Aquafeel Philly. Voy a tu cocina, hago las pruebas delante de ti y te explico cada resultado. Tú decides con calma, sin compromiso.", "I'm Rick (Henrique Silva), from Aquafeel Philly. I come to your kitchen, run the tests in front of you and explain every result. You decide at your own pace, with no obligation."],
+"Sou o Rick (Henrique Silva), da Aquafeel Philly, e trabalho com a Aquafeel há 9 anos. Vou à sua cozinha, faço os testes na sua frente e explico cada resultado. Você decide com calma, sem compromisso.": ["Soy Rick (Henrique Silva), de Aquafeel Philly, y trabajo con Aquafeel desde hace 9 años. Voy a tu cocina, hago las pruebas delante de ti y te explico cada resultado. Tú decides con calma, sin compromiso.", "I'm Rick (Henrique Silva), from Aquafeel Philly, and I have worked with Aquafeel for 9 years. I come to your kitchen, run the tests in front of you and explain every result. You decide at your own pace, with no obligation."],
 "Atendo em português, espanhol e inglês.": ["Atiendo en español, inglés y portugués.", "I speak English, Spanish and Portuguese."],
 "Conheça o Rick": ["Conoce a Rick", "Meet Rick"],
-"Rick Silva com o prêmio da Aquafeel Solutions": ["Rick Silva con el premio de Aquafeel Solutions", "Rick Silva holding his Aquafeel Solutions award"],
+"Rick Silva com o uniforme da Aquafeel Solutions": ["Rick Silva con el uniforme de Aquafeel Solutions", "Rick Silva in his Aquafeel Solutions uniform"],
 "Cliente antigo": ["Cliente anterior", "Existing client"],
 "Completar": ["Completar", "Complete it"],
 "Cliente antigo: completar endereço e data da instalação": ["Cliente anterior: completar dirección y fecha de instalación", "Existing client: add address and installation date"],
