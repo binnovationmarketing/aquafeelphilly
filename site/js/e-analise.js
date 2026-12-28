@@ -21,7 +21,7 @@ const Repouso = (() => {
   function para() { clearInterval(som); som = 0; el.classList.remove('fim'); trava?.release?.(); trava = null; }
   function tique() { if (!S.rep) { el.hidden = true; return; } const f = falta(); if (f > 0) { el.hidden = false; el.innerHTML = `${ic('test-tube')} <b class="num">${fmtT(f)}</b>`; el.setAttribute('aria-label', t`Repouso dos tubos: faltam ${fmtT(f)}`); } else { if (!S.repOk) { el.hidden = false; el.innerHTML = `${ic('bell-ringing')} <b>${t('Tubos prontos')}</b>`; if (ac) toca(); } else el.hidden = true; } const c = document.getElementById('repC'); if (c) { c.querySelector('b').textContent = fmtT(f); c.style.setProperty('--k', 1 - f / T); if (!f && pronto) { const p = pronto; pronto = null; p(); } } }
   setInterval(tique, 500); document.addEventListener('visibilitychange', () => { if (!document.hidden && S.rep && falta()) prende(); });
-  el.onclick = () => { const f = falta(); if (!f) { para(); S.repOk = 1; salva(); } S.lab = PROVAS.findIndex(p => p.id === 'prec'); if (location.hash === '#laboratorio') lab(1); else location.hash = '#laboratorio'; tique(); };
+  el.onclick = () => { const f = falta(); if (!f) { para(); S.repOk = 1; salva(); } if (modo === 'fechamento') S.volF = 1; S.lab = PROVAS.findIndex(p => p.id === 'prec'); salva(); if (location.hash === '#laboratorio') lab(1); else location.hash = '#laboratorio'; tique(); };
   return { falta, fmtT, para, ok() { para(); S.repOk = 1; salva(); tique(); }, comeca() { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); } catch (e) {} S.rep = Date.now(); S.repOk = 0; salva(); prende(); tique(); }, zera() { para(); S.rep = 0; S.repOk = 0; }, quando(f) { pronto = f; } };
 })();
 

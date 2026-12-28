@@ -91,7 +91,7 @@
 /* Etapas de trabalho: tela cheia, fundo branco fosco e só o cartão de vidro. As etapas com cena 3D continuam com a cena. */
 (() => {
   const so = () => document.querySelector('#somB'), som = m => { m.innerHTML = so().innerHTML; m.setAttribute('aria-label', so().getAttribute('aria-label') || ''); };
-  const FO = new Set([0, 1, 12, 15, 16, 17, 18]), h = document.documentElement, ve = () => {
+  const FO = new Set([0, 1, 12, 14, 16, 17, 18, 19]), h = document.documentElement, ve = () => {
     const f = modo === 'laboratorio' ? S.lab < 0 || S.lab >= PROVAS.length : modo === 'fechamento' && FO.has(Math.min(S.passo, FE.length - 1)), on = !!(f && aberta);
     h.classList.toggle('foco', on); h.classList.toggle('passoM', modo === 'laboratorio' || modo === 'fechamento'); if (on) { document.querySelectorAll('.modo.min').forEach(m => m.classList.remove('min')); Cena.parar(); }
     const n = document.querySelector('#nav2'), a = document.querySelector('.modo:not([hidden]) .cab span'); if (n) { let e = n.querySelector('.etN'); if (!e) { e = document.createElement('b'); e.className = 'etN'; n.children[0].after(e); } e.textContent = a?.textContent || (modo === 'laboratorio' && S.lab >= PROVAS.length ? t('Relatório da família') : ''); let m = n.querySelector('[data-som]'); if (!m && so()) { m = document.createElement('button'); m.type = 'button'; m.className = 'vd'; m.dataset.som = ''; m.onclick = () => { so().click(); som(m); }; n.append(m); n.append(n.querySelector('[data-nv=fechar]')); } if (m) som(m); }
@@ -99,3 +99,13 @@
   const o = new MutationObserver(ve); ['#lab', '#fecha'].forEach(s => { const e = document.querySelector(s); if (e) o.observe(e, { childList: true }); });
   document.querySelectorAll('.modo').forEach(e => o.observe(e, { attributes: true, attributeFilter: ['hidden'] })); addEventListener('hashchange', () => setTimeout(ve, 0)); ve();
 })();
+
+/* análise aberta e a tela está na apresentação: botão fixo para voltar às provas */
+(() => {
+  const b = document.createElement('button'); b.type = 'button'; b.id = 'volA'; b.hidden = true; document.body.append(b);
+  const ativa = () => aberta && !modo && !Base_() && S.lab >= 0 && (Object.keys(S.feitas).length > 0 || S.rep) && !(S.passo >= FE.length - 1), Base_ = () => typeof Base !== 'undefined' && Base.casa;
+  const ve = () => { const on = !!ativa(); if (b.hidden === on) b.hidden = !on; if (on) { const x = `${ic('flask')} <span>${t(S.passo > 0 && proxima() >= PROVAS.length ? 'Voltar ao fechamento' : 'Voltar às provas')}</span>`; if (b.innerHTML !== x) b.innerHTML = x; } };
+  b.onclick = retoma; addEventListener('hashchange', () => setTimeout(ve, 0)); setInterval(ve, 700); ve();
+})();
+
+(() => { const r = document.getElementById('rep'), n = document.getElementById('nav2'), f = document.getElementById('familia'); if (!r || !n) return; const ve = () => { const d = modo === 'laboratorio' || modo === 'fechamento'; if (d && r.parentNode !== n) n.querySelector('.etN') ? n.querySelector('.etN').after(r) : n.append(r); if (!d && r.parentNode === n) f.before(r); n.classList.toggle('comR', d && !r.hidden && !(modo === 'laboratorio' && PROVAS[S.lab]?.id === 'prec' && !r.classList.contains('fim'))); }; addEventListener('hashchange', () => setTimeout(ve, 0)); setInterval(ve, 400); ve(); })();
