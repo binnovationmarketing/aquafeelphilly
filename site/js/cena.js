@@ -821,7 +821,7 @@ const vv = V();
 function quadro(dt, mudo) {
   tot += dt; for (const a of [...anims]) { if (a.g !== ger) { anims.delete(a); continue; } a.t += dt; const k = Math.min(1, a.t / a.dur); a.fn(k); if (k >= 1) { anims.delete(a); a.ok(); } }
   if (!cur) return; zona(dt); enquadra(cur, calmo ? 1 : 1 - Math.exp(-dt * 3.4)); cur.up(tot, dt); if (mudo) return; filme.pinta(cur, nome); lava.passa(dt);
-  (cur.ro || []).forEach(r => { vv.copy(r.p).project(cam); const vis = r.on && vv.z < 1 && Math.abs(vv.x) < 1 && Math.abs(vv.y) < 1.04; r.e.hidden = !vis; if (vis) { const m = (r.w || (r.w = r.e.offsetWidth)) / 2 + 8, X = cl((vv.x + 1) / 2 * W, m, W - m); r.e.style.transform = `translate(-50%,-50%) translate(${X}px,${cl((1 - vv.y) / 2 * H, 104, H - 40)}px)`; } });
+  (cur.ro || []).forEach(r => { vv.copy(r.p).project(cam); const vis = r.on && vv.z < 1 && Math.abs(vv.x) < 1 && Math.abs(vv.y) < 1.04; r.e.hidden = !vis; if (vis) { if (!r.w || !(++r.nw % 40)) r.w = r.e.offsetWidth, r.nw ||= 0; const m = r.w / 2 + 10, X = cl((vv.x + 1) / 2 * W, m, W - m); r.e.style.transform = `translate(-50%,-50%) translate(${X}px,${W < 860 ? Math.max(ZN.t + 20, Math.min(ZN.b - 16, (1 - vv.y) / 2 * H)) : cl((1 - vv.y) / 2 * H, 104, H - 40)}px)`; } });
 }
 /* se o aparelho não acompanha, baixa a resolução aos poucos */
 let soma = 0, nq = 0; const ritmo = d => { if (d > .2) return; soma += d; if (++nq === 45) { if (soma / nq > .03 && qual > .5) { qual *= .82; mede(); } soma = nq = 0; } };

@@ -1,5 +1,9 @@
 /* chave em português: [espanhol, inglês] */
 const TRAD = {
+"Árvore": ["Árbol", "Tree"],
+"Solução de problemas": ["Solución de problemas", "Troubleshooting"],
+"Embaixadores": ["Embajadores", "Ambassadors"],
+"Recrutamento": ["Reclutamiento", "Recruiting"],
 "Fazer a reanálise da água": ["Hacer el reanálisis del agua", "Do the water retest"],
 "Ler o contrato e enviar o resumo": ["Leer el contrato y enviar el resumen", "Read the contract and send the summary"],
 "Enviar o convite do portal": ["Enviar la invitación del portal", "Send the portal invite"],
