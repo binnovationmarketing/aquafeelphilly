@@ -555,5 +555,7 @@ input:is([type=url],[type=search],[type=password],[type=date],[type=time]):not(#
 @media(min-width:860px){html.passoM:not(.foco){--topo:74px}}
 .reS{margin:0 auto 14px;min-height:44px;background:none;border:0;font:600 16px Geist,system-ui;color:#2f3192;text-decoration:underline;cursor:pointer}
 .relB{display:grid;gap:12px}.relB>*{margin:0!important}.relB p{font-weight:400!important;font-size:16px!important;line-height:1.45}.relB:has([data-relm]) [data-rel]{display:none}
+.autF{display:grid;gap:8px;padding:16px;border-radius:20px;background:#fff;border:1px solid #cbd9ea}.autF h3{display:flex;gap:10px;align-items:center;font-size:18px;margin:0}.autF p{margin:0;font-size:16px}.relB details{padding:0}.relB details>b{display:block;margin:12px 0 6px}
+.relB details,.relB details[open]{background:none!important;box-shadow:none!important;border:0!important;border-top:1px solid #c3d1e4!important;border-radius:0!important;padding:0!important;margin:0}.relB summary{font-weight:600;color:#14233f}
 
 .marca img.selo,#topo .marca img.selo{width:48px;height:48px;padding:0;background:none;box-shadow:0 0 0 1px #ffffff59,0 4px 14px #0a1a3a59}#entra .papel img.selo{width:104px;height:104px;padding:0;background:none;box-shadow:none;border-radius:50%;filter:drop-shadow(0 10px 18px #0a1a3a40)}@media(min-width:900px){.topoI{display:flex!important}}

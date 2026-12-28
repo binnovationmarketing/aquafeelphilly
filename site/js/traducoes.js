@@ -1,5 +1,15 @@
 /* chave em português: [espanhol, inglês] */
 const TRAD = {
+"Relatório completo no final": ["Informe completo al final", "Full report at the end"],
+"Para receber o relatório, precisamos da autorização de vocês para fotografar as provas. Só copos e tubos, sem rostos.": ["Para recibir el informe, necesitamos su autorización para fotografiar las pruebas. Solo vasos y tubos, sin rostros.", "To receive the report, we need your permission to photograph the tests. Only glasses and tubes, no faces."],
+"Autorizamos as fotos das provas e o uso delas no nosso relatório.": ["Autorizamos las fotos de las pruebas y su uso en nuestro informe.", "We allow photos of the tests and their use in our report."],
+"Sem fotos: a família ainda não autorizou. Elas entram no relatório.": ["Sin fotos: la familia aún no autorizó. Ellas entran en el informe.", "No photos: the family has not given permission yet. They go into the report."],
+"A família autoriza as fotos": ["La familia autoriza las fotos", "The family allows the photos"],
+"A família autoriza": ["La familia autoriza", "The family allows it"],
+"Mostre os dois copos juntos, sem rostos.": ["Muestre los dos vasos juntos, sin rostros.", "Show both glasses together, no faces."],
+"Resultados com as fotos de cada prova, a água do ZIP com fontes públicas e o novo hábito, em um PDF sem preço.": ["Resultados con las fotos de cada prueba, el agua del ZIP con fuentes públicas y el nuevo hábito, en un PDF sin precio.", "Results with photos of each test, ZIP water data with public sources and the new habit, in a PDF with no pricing."],
+"Faltam {0} fotos": ["Faltan {0} fotos", "{0} photos missing"],
+"Para receber o relatório, a família autoriza fotos das provas. Só copos e tubos, sem rostos.": ["Para recibir el informe, la familia autoriza fotos de las pruebas. Solo vasos y tubos, sin rostros.", "To receive the report, the family allows photos of the tests. Only glasses and tubes, no faces."],
 "ZIP da casa": ["ZIP de la casa", "Home ZIP code"],
 "Sem o ZIP, o relatório sai sem os contaminantes da região.": ["Sin el ZIP, el informe sale sin los contaminantes de la región.", "Without the ZIP, the report leaves out local contaminants."],
 "Opcional. Se tirar, ela entra na ficha e no relatório.": ["Opcional. Si la toma, entra en la ficha y en el informe.", "Optional. If you take one, it goes into the record and the report."],
