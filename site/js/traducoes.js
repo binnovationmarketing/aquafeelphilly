@@ -1,5 +1,9 @@
 /* chave em português: [espanhol, inglês] */
 const TRAD = {
+"Cliente antigo": ["Cliente anterior", "Existing client"],
+"Completar": ["Completar", "Complete it"],
+"Cliente antigo: completar endereço e data da instalação": ["Cliente anterior: completar dirección y fecha de instalación", "Existing client: add address and installation date"],
+"{0} no total": ["{0} en total", "{0} in total"],
 "Relatório completo no final": ["Informe completo al final", "Full report at the end"],
 "Para receber o relatório, precisamos da autorização de vocês para fotografar as provas. Só copos e tubos, sem rostos.": ["Para recibir el informe, necesitamos su autorización para fotografiar las pruebas. Solo vasos y tubos, sin rostros.", "To receive the report, we need your permission to photograph the tests. Only glasses and tubes, no faces."],
 "Autorizamos as fotos das provas e o uso delas no nosso relatório.": ["Autorizamos las fotos de las pruebas y su uso en nuestro informe.", "We allow photos of the tests and their use in our report."],
