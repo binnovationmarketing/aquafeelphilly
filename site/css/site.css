@@ -559,3 +559,5 @@ input:is([type=url],[type=search],[type=password],[type=date],[type=time]):not(#
 .relB details,.relB details[open]{background:none!important;box-shadow:none!important;border:0!important;border-top:1px solid #c3d1e4!important;border-radius:0!important;padding:0!important;margin:0}.relB summary{font-weight:600;color:#14233f}
 
 .marca img.selo,#topo .marca img.selo{width:48px;height:48px;padding:0;background:none;box-shadow:0 0 0 1px #ffffff59,0 4px 14px #0a1a3a59}#entra .papel img.selo{width:104px;height:104px;padding:0;background:none;box-shadow:none;border-radius:50%;filter:drop-shadow(0 10px 18px #0a1a3a40)}@media(min-width:900px){.topoI{display:flex!important}}
+
+#cidS{display:flex;flex-wrap:wrap;gap:4px 16px;margin:14px 0;font-size:15px}#cidS a{color:inherit;min-height:32px;display:inline-flex;align-items:center}
