@@ -14,7 +14,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/icons/fav-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/icons/fav-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/icons/selo-180.png"><meta name="apple-mobile-web-app-title" content="Aquafeel Philly">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css">
-<link rel="stylesheet" href="/css/site.css?v=c0bd44de">
+<link rel="stylesheet" href="/css/site.css?v=dc28e18f">
 <script>if (/[#&](access_token|error_description)=/.test(location.hash)) location.replace("/equipe" + location.hash)</script>
 </head>
 <body>
@@ -167,6 +167,8 @@
 
   <section class="faixa parada" id="quem"><div class="miolo quemG"><img src="/img/rick-uniforme.webp" alt="Rick Silva com o uniforme da Aquafeel Solutions" width="960" height="1200" loading="lazy"><div class="fic"><h2>Quem vai à sua casa</h2><p class="lead">Sou o Rick (Henrique Silva), da Aquafeel Philly, e trabalho com a Aquafeel há 9 anos. Vou à sua cozinha, faço os testes na sua frente e explico cada resultado. Você decide com calma, sem compromisso.</p><p><b>Atendo em português, espanhol e inglês.</b></p><div class="linhaB"><a class="btn" href="/pt/quem-sou/" onclick="this.href={es:'/es/quien-soy/',en:'/en/about-rick/'}[Idioma.atual]||'/pt/quem-sou/'">Conheça o Rick</a></div></div></div></section>
 
+  <section class="faixa parada" id="clientes"><div class="miolo"><h2>Famílias contam como foi</h2><div class="dpS"><figure><video controls playsinline preload="none" poster="/video/dep/roger.webp" width="720" height="1280" aria-label="Roger"><source src="/video/dep/roger.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/roger-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/roger-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/roger-en.vtt"></video><blockquote>A água que a gente tem agora é totalmente diferente.</blockquote><figcaption>Roger</figcaption></figure><figure><video controls playsinline preload="none" poster="/video/dep/familia.webp" width="720" height="1280" aria-label="Cliente Aquafeel"><source src="/video/dep/familia.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/familia-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/familia-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/familia-en.vtt"></video><blockquote>Hoje eu posso sentir claramente a diferença na nossa água.</blockquote><figcaption>Cliente Aquafeel</figcaption></figure><figure><video controls playsinline preload="none" poster="/video/dep/thiago.webp" width="720" height="1280" aria-label="Thiago"><source src="/video/dep/thiago.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/thiago-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/thiago-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/thiago-en.vtt"></video><blockquote>Estamos muito felizes com todo o trabalho.</blockquote><figcaption>Thiago</figcaption></figure><figure><video controls playsinline preload="none" poster="/video/dep/thiagop.webp" width="720" height="1280" aria-label="Thiago P."><source src="/video/dep/thiagop.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/thiagop-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/thiagop-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/thiagop-en.vtt"></video><blockquote>E foi a melhor decisão.</blockquote><figcaption>Thiago P.</figcaption></figure></div><p class="dpN">Opinião pessoal de clientes, na fala original e com legenda. Cada casa e cada água são diferentes.</p></div></section>
+<script>(function(){var V=[].slice.call(document.querySelectorAll('.dpS video'));V.forEach(function(v){v.addEventListener('play',function(){var l=(typeof Idioma!=='undefined'&&Idioma.atual)||document.documentElement.lang.slice(0,2);[].forEach.call(v.textTracks,function(t){t.mode=t.language===l?'showing':'disabled'});V.forEach(function(o){if(o!==v)o.pause()})})})})()</script>
   <section class="faixa ce parada" id="agendar"><div class="miolo duas" style="align-items:start"><div class="fic">
     <h2>Escolha um bom momento para testar a água</h2>
     <p class="lead">A análise é gratuita, feita na sua cozinha, em cerca de uma hora. Vocês veem o resultado na hora e decidem sem compromisso.</p>
@@ -208,7 +210,7 @@
   <p class="aviso">Pode preencher só um nome. Os dados da visita ficam na ficha da família.</p>
   <button class="btn cheio" value="ok">Continuar</button></form></dialog>
 
-<script src="/js/traducoes.js?v=4f7729e7"></script>
+<script src="/js/traducoes.js?v=2c3b2d18"></script>
 <script src="/js/idioma.js?v=25d2b510"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script src="/js/cena.js?v=b42adf96"></script>
