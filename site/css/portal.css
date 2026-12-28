@@ -114,3 +114,5 @@ a.bt{text-decoration:none}
 .pss{font-size:17px;font-weight:600;margin:10px 0 8px}#msg{display:grid;gap:12px;margin-top:8px}#msg .pss{margin-bottom:0}#msg .fr{margin:0}.puls{animation:puls 1.1s ease-in-out 3}@keyframes puls{50%{transform:scale(1.03);box-shadow:0 0 0 8px #0b6b4526}}@media(prefers-reduced-motion:reduce){.puls{animation:none}}
 #app.semT .ab{display:none}
 .dcs small{white-space:nowrap}
+.gi li .bt{margin-top:10px;padding:0 12px}.gi li a.bt{margin-top:0;text-decoration:none}.gi li .fr{margin:10px 0 0}
+@media(max-width:480px){.ab button,.ab button span,.ab button small{font-size:11px!important;letter-spacing:-.025em}.ab{padding-inline:5px!important}.ab button{padding-inline:0!important}}
