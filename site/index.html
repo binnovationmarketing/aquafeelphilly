@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Aquafeel Philly | Análise de água gratuita em Pennsylvania e New Jersey</title>
+<meta name="description" content="Veja em 3D o caminho da água até a sua cozinha, confira os dados oficiais do seu ZIP e agende uma análise gratuita em casa. Atendimento em português, espanhol e inglês.">
+<link rel="canonical" href="https://aquafeelphilly.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://aquafeelphilly.com/"><meta property="og:title" content="A saúde da família começa pela água"><meta property="og:description" content="Veja em 3D o caminho da água até a sua cozinha, confira os dados oficiais do seu ZIP e agende uma análise gratuita em casa. Atendimento em português, espanhol e inglês."><meta property="og:image" content="https://aquafeelphilly.com/img/capa-selo.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="/manifest.webmanifest"><meta property="og:site_name" content="Aquafeel Philly"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://aquafeelphilly.com/#site", "name": "Aquafeel Philly", "alternateName": "Aquafeel Philly Water & Health", "url": "https://aquafeelphilly.com/", "publisher": {"@id": "https://aquafeelphilly.com/#empresa"}}, {"@type": "HomeAndConstructionBusiness", "@id": "https://aquafeelphilly.com/#empresa", "logo": "https://aquafeelphilly.com/icons/logo.png", "image": ["https://aquafeelphilly.com/icons/logo.png", "https://aquafeelphilly.com/img/capa-selo.jpg"], "name": "Aquafeel Philly Water & Health", "url": "https://aquafeelphilly.com/", "telephone": "+1-240-780-6473", "email": "aquafeelphilly@gmail.com", "sameAs": ["https://www.instagram.com/aquafeelphilly/"], "areaServed": ["Pennsylvania", "New Jersey", "Delaware", "Maryland", "Virginia"], "knowsLanguage": ["pt", "es", "en"]}]}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e4eaef">
+<link rel="preload" as="image" href="/video/gota.webp" media="(max-aspect-ratio:1/1)"><link rel="preload" as="image" href="/video/gota-g.webp" media="(min-aspect-ratio:1/1)">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/icons/fav-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/icons/fav-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/icons/selo-180.png"><meta name="apple-mobile-web-app-title" content="Aquafeel Philly">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css">
+<link rel="stylesheet" href="/css/site.css?v=df887e6b">
+<script>if (/[#&](access_token|error_description)=/.test(location.hash)) location.replace("/equipe" + location.hash)</script>
+</head>
+<body>
+<a class="salta" href="#inicio">Pular para o conteúdo</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="rotulos" aria-hidden="true"></div>
+
+<header id="topo">
+  <a class="marca" href="#inicio"><img class="selo" src="/img/selo.webp" alt="">
+    <span>Aquafeel Philly<small>Water &amp; Health</small></span></a>
+  <nav aria-label="Principal"><a href="#agendar">Agendar análise</a><a href="/carreira">Carreira</a><a href="#raiox">A sua casa</a><a href="#agua-local">Água local</a><a href="#ciclo">Reciclagem</a><a href="#sistema">Programa</a><a href="/portal">Cliente</a><a href="/portal#u">University</a><a href="/equipe">Analista</a></nav>
+  <div class="idi seg topoI" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">PT</button><button type="button" data-l="es" lang="es">ES</button><button type="button" data-l="en" lang="en">EN</button></div>
+  <button id="familia" type="button" hidden><i class="ph-bold ph-users" aria-hidden="true"></i><span>Nome da família</span></button>
+  <button id="menu" type="button" aria-label="Abrir menu" aria-expanded="false"><i class="ph-bold ph-list"></i></button>
+</header>
+<div id="menuL" hidden><div class="idi seg" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div><button type="button" data-abre="analise">Marcar análise gratuita</button><a href="#raiox">A água na sua casa</a><a href="#agua-local">Água do meu ZIP</a><a href="#torneira">Começar a análise</a><a href="#ciclo">Reciclagem</a><details class="subm"><summary>Aprender sobre a água</summary><a href="#historia">História dos canos</a><a href="#casa">A casa por dentro</a><a href="#cozinha">A água na cozinha</a><a href="#corpo">A água e o corpo</a><a href="#garrafas">Gastos com água e sabão</a><a href="#sistema">O programa</a></details><a href="/carreira">Trabalhe com a gente</a><a href="/portal">Portal do cliente</a><a href="/portal#u">Portal University</a><a href="/equipe">Portal do analista</a></div>
+
+<main id="venda">
+  <section class="abre" id="inicio"><i class="parada pa1"></i><i class="parada pa2"></i><div class="abreF">
+    <div class="vid vA"><video muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" data-v="gota"></video></div>
+    <div class="vid vB"><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-v="fundo"></video></div>
+    <div class="abreT">
+      <h1>A saúde da família começa pela água</h1>
+      <p class="lead">Vocês escolhem a comida, a escola e o médico. Hoje, vamos olhar juntos para a água que entra em casa todos os dias.</p>
+      <div class="linhaB"><button class="btn" id="comecar" type="button">Começar a apresentação <i class="ph-bold ph-arrow-down"></i></button><a class="btn s" href="#agendar">Agendar análise gratuita</a></div>
+      <div class="idi" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div>
+    </div>
+    <div class="abreU"><h2>Cristalina não quer dizer pura</h2><p>Chumbo, nitrato e PFAS não têm cor, cheiro nem gosto. Veja o que já foi encontrado na água da sua região.</p></div>
+    <button type="button" id="abreP" aria-label="Pausar o vídeo"><i class="ph-bold ph-pause"></i></button>
+  </div></section>
+
+  
+
+  <section data-tela="reciclagem" class="palco" id="ciclo" data-cena="ciclo"></section>
+  <section data-tela="canos" class="palco" id="historia" data-cena="cano"></section>
+  <section class="palco" id="raiox" data-cena="raiox"></section>
+  <section data-tela="cozinha" class="palco" id="cozinha" data-cena="cozinha"></section>
+
+  <section class="faixa parada" id="numeros"><div class="miolo">
+    <h2>Os números da nossa região</h2>
+    <p class="lead">Não acreditem na nossa palavra. Toquem na fonte e confiram agora.</p>
+    <div class="passos nums" id="numC"></div>
+    <p class="aviso" style="margin-top:26px">A água sai da estação dentro da lei. Esses números falam da região, não da sua torneira. Para saber dela, só testando.</p>
+  </div></section>
+
+  <section data-tela="gastos" class="faixa ce parada" id="guardiao"><div class="miolo">
+    <h2>Quem cuida da saúde dessa casa?</h2>
+    <p class="lead">A cidade cuida da água até a rua. Do portão para dentro, a responsabilidade é de quem mora. Quem é você nessa família? Pode marcar mais de um.</p>
+    <div class="abas" id="abasGuarda"></div>
+    <div id="guardaC" style="margin-top:28px" aria-live="polite"></div>
+  </div></section>
+
+  <section class="faixa parada" id="agua-local"><div class="miolo">
+    <h2>Como está a água onde vocês moram</h2>
+    <p class="lead">Dados públicos da EPA e das companhias de água. As barras mostram quanto do limite cada resultado ocupa.</p>
+    <div class="cart zipC" id="zipC"><h3 style="font-size:26px">O que tem na água do seu ZIP?</h3><p>Digite o ZIP. Mostramos aqui o que os órgãos oficiais mediram na água da sua companhia, e onde cada grupo pode agir em você e nos seus filhos.</p><label class="zip">Seu ZIP<input type="text" id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="Ex.: 19148"></label><p id="zipM" class="aviso" aria-live="polite"></p><a class="btn s cheio" id="zipE" href="https://www.ewg.org/tapwater/" target="_blank" rel="noopener"><i class="ph-bold ph-magnifying-glass"></i> <span>Abrir a lista da EWG para este ZIP</span></a><a class="btn s cheio" href="#corpo" style="margin-top:12px"><i class="ph-bold ph-person-arms-spread"></i> <span>Ver no corpo em 3D</span></a><p class="aviso">A EWG é uma organização independente. O botão abre a página dela já com o seu ZIP. As metas da EWG são mais rígidas que a lei: estar acima delas não quer dizer que a água é ilegal.</p></div>
+    <div id="epaC" aria-live="polite"></div>
+    <details class="maisE"><summary>Ver os dados por estado</summary><div class="abas" id="abasEstado"></div><div class="estado" id="estado" aria-live="polite"></div></details>
+  </div></section>
+
+  <section data-tela="saude" class="palco" id="corpo" data-cena="corpo"><div class="quadro parada"><div class="papel" id="corpoP" aria-live="polite"></div></div></section>
+
+  <section data-tela="saude" class="palco" id="ferver" data-cena="panela"><div class="quadro parada"><div class="papel">
+    <h2>Ferver a água resolve?</h2>
+    <p class="lead" id="feT" aria-live="polite"></p>
+    <div class="lr"><label for="feR">Água que já evaporou</label><output id="feO"></output></div><input type="range" id="feR" min="0" max="100" step="1" value="0"><p class="aviso feD"><i class="ph-bold ph-hand-tap"></i> <span>Toque em um ponto para ver como afeta a família e os aparelhos.</span></p>
+    <ul class="lista fe"><li><i class="ph-bold ph-check-circle"></i><span><b>Mata bactérias.</b> Se a cidade mandar ferver, ferva.</span></li><li><i class="ph-bold ph-arrow-up"></i><span><b>Joga vapor no ar.</b> Subprodutos do cloro saem da água e a família respira parte deles. Abra a janela.</span></li><li><i class="ph-bold ph-x-circle"></i><span><b>Não tira metal, nitrato nem PFAS.</b> A água vai embora e eles ficam.</span></li><li><i class="ph-bold ph-stack"></i><span><b>Cálcio vira crosta.</b> Parte gruda na panela. O magnésio quase todo fica na comida.</span></li></ul>
+  </div></div></section>
+
+  <section data-tela="programa" class="faixa parada" id="fonte"><div class="miolo">
+    <h2>De onde vem a água da sua casa?</h2>
+    <p class="lead">Cada fonte pede um cuidado diferente. Escolha a de vocês.</p>
+    <div class="abas" id="abasFonte"></div><div class="trio" id="fonteC" aria-live="polite"></div>
+  </div></section>
+
+  <section data-tela="saude" class="faixa parada" id="contaminantes"><div class="miolo">
+    <h2>O que a EPA controla na água, e por quê</h2>
+    <p class="lead">A lista oficial tem mais de 90 contaminantes. Toque em um efeito para ver quais deles a EPA associa a esse problema.</p>
+    <div class="abas" id="abasEfeito"></div>
+    <div>
+      <div class="conts" id="conts" aria-live="polite"></div>
+      <p class="fonte" style="margin-top:18px">Efeitos possíveis de exposição prolongada acima do limite, segundo o guia da EPA “El agua del grifo: lo que usted debe saber” e a regra de PFAS de 2024. Estar na lista não significa que o contaminante está na sua torneira. Para saber, é preciso análise em laboratório certificado.</p>
+      <div style="margin-top:20px;color:var(--tinta)" data-q="epa"></div>
+    </div>
+  </div></section>
+
+  
+
+  <section data-tela="gastos" class="palco" id="garrafas" data-cena="garagem"><div class="quadro parada"><div class="papel">
+    <h2>Quanto plástico passa pela sua casa?</h2>
+    <p class="lead">Quantas garrafinhas cada um bebe por dia? O monte ao lado é o que vocês carregam em um mês.</p>
+    <div id="garC"></div>
+  </div></div></section>
+
+  <section data-tela="gastos" class="palco" id="dinheiro" data-cena="lar"><div class="quadro parada"><div class="papel">
+    <h2>Onde o dinheiro de vocês fica melhor?</h2>
+    <p class="lead">Fardos de água, sabão de roupa, amaciante, detergente, limpa-vidros, multiuso, shampoo. Todo mês a mesma lista, a vida toda.</p>
+    <div id="dinC"></div>
+  </div></div></section>
+
+  <section class="palco" id="torneira" data-cena="cozinha"><div class="quadro parada"><div class="papel">
+    <h2>Agora, a água da casa de vocês</h2>
+    <p class="lead">Abram a torneira da cozinha por 1 minuto, só com água fria. Assim a amostra vem do cano, e não da água que dormiu parada.</p>
+    <div id="torn" aria-live="polite"></div>
+    
+  </div></div></section>
+
+  
+
+  <section class="faixa parada" id="como"><div class="miolo">
+    <h2>Como funciona a análise gratuita</h2>
+    <p class="lead">Cerca de uma hora, na sua cozinha, com vocês acompanhando cada prova.</p>
+    <div class="passos" id="passos"></div>
+    <button class="btn" type="button" data-abre="analise" style="margin-top:34px"><i class="ph-bold ph-calendar-check"></i> Quero minha análise</button>
+  </div></section>
+
+  <section data-tela="programa" class="palco" id="sistema" data-cena="tanque"></section>
+
+  <section data-tela="programa" class="faixa parada" id="programa"><div class="miolo">
+    <h2>O programa completo</h2>
+    <p class="lead">Tratamento para a casa toda, água de beber na cozinha e produtos de limpeza para a família.</p>
+    <img src="/img/programa.jpg" alt="Sistema Aquafeel, osmose reversa e linha Pure Selects" width="1122" height="908" loading="lazy" style="width:100%;border-radius:22px;margin-top:30px;max-height:640px;object-fit:cover">
+    <div class="duas" style="margin-top:clamp(36px,5vw,70px)">
+      <div><h3 style="font-size:28px">Osmose reversa alcalina, com a Watts</h3><p class="lead" style="margin-top:12px">Fica embaixo da pia e cuida da água de beber e cozinhar. A Watts nasceu em 1874, em Massachusetts, e trabalha com soluções de água há mais de 150 anos.</p><a class="btn s" href="https://www.watts.com/" target="_blank" rel="noopener" style="margin-top:16px"><i class="ph-bold ph-arrow-square-out"></i> <span>Conhecer a Watts</span></a>
+      <ul class="lista"><li><i class="ph-bold ph-funnel"></i><span><b>Sedimento de 5 micras</b> para areia, limo e óxido.</span></li><li><i class="ph-bold ph-drop-half-bottom"></i><span><b>Dois estágios de carvão</b> para cloro, gosto e odor.</span></li><li><i class="ph-bold ph-circles-three-plus"></i><span><b>Membrana de osmose</b> para sais e metais dissolvidos.</span></li><li><i class="ph-bold ph-sparkle"></i><span><b>Pós-filtro e etapa alcalina</b> que devolve minerais, com pH em torno de 8,5.</span></li></ul></div>
+      <img src="/img/osmose.jpg" alt="Osmose reversa de cinco estágios com tanque de armazenamento" width="352" height="290" loading="lazy" style="max-width:460px;margin:auto">
+    </div>
+    <div class="duas" style="margin-top:clamp(36px,5vw,70px)">
+      <img src="/img/pure.jpg" alt="Linha Pure Selects: lavanderia, cozinha, banho e limpeza" width="1500" height="970" loading="lazy">
+      <div><h3 style="font-size:28px">Pure Selects para a casa toda</h3><p class="lead" style="margin-top:12px">Concentrados hipoalergênicos e biodegradáveis, de base vegetal, sem corantes. A primeira dotação vem com a instalação.</p><a class="btn s" href="https://pureselects.com/" target="_blank" rel="noopener" style="margin-top:16px"><i class="ph-bold ph-arrow-square-out"></i> <span>Conhecer a Pure Selects</span></a>
+      <ul class="lista"><li><i class="ph-bold ph-package"></i><span><b>4 caixas</b> de sabão ultra concentrado, de base vegetal e mineral, biodegradável e hipoalergênico, para lavanderia, cozinha, banho, vidros e multiuso. Duram cerca de 2 anos para a casa toda.</span></li><li><i class="ph-bold ph-arrows-clockwise"></i><span><b>Reposição</b> quando quiserem. O intervalo mínimo entre entregas é de 6 meses.</span></li><li><i class="ph-bold ph-shield-check"></i><span><b>Garantia limitada de <span data-c="garantia"></span> anos</b> no sistema, conforme o certificado escrito.</span></li></ul></div>
+    </div>
+  </div></section>
+
+
+
+  <section data-tela="programa" class="faixa parada" id="decidir"><div class="miolo">
+    <h2>Quatro perguntas antes de dizer sim</h2>
+    <p class="lead">Uma decisão boa para a família aguenta qualquer pergunta. Façam todas.</p>
+    <div class="passos" id="decC"></div>
+    <div class="cart" style="margin-top:34px"><h3 style="font-size:26px">E se a gente se arrepender?</h3><ul class="lista"><li><i class="ph-bold ph-calendar-x"></i><span><b>Três dias úteis para cancelar</b>, contados da assinatura. O formulário vai junto com o contrato.</span></li><li><i class="ph-bold ph-shield-check"></i><span><b>Garantia limitada por escrito</b>, com o certificado na mão de vocês.</span></li><li><i class="ph-bold ph-certificate"></i><span><b>Confiram com outro laboratório.</b> Um laboratório certificado pode repetir qualquer resultado nosso.</span></li></ul>
+    <p>Deixar como está também é uma escolha. Galão, sabão e produto de limpeza continuam na lista do mercado todo mês.</p></div>
+  </div></section>
+
+
+  <section class="faixa parada" id="aprender"><div class="miolo"><h2>Quer entender melhor?</h2><p class="lead">Escolha um tema. Cada um abre em uma tela própria, com a animação completa.</p><div class="temas"><a href="#ciclo"><i class="ph-bold ph-recycle"></i><span><b>Reciclagem da água</b><small>Do ralo ao rio, e do rio à torneira.</small></span></a><a href="#historia"><i class="ph-bold ph-pipe"></i><span><b>História dos canos</b><small>De 1801 até a sua rua.</small></span></a><a href="#casa"><i class="ph-bold ph-house-line"></i><span><b>A casa por dentro</b><small>Cano, aquecedor, roupa, louça e banho.</small></span></a><a href="#cozinha"><i class="ph-bold ph-hand-heart"></i><span><b>A água na cozinha</b><small>A fruta, a mão e quem confia em você.</small></span></a><a href="#corpo"><i class="ph-bold ph-heartbeat"></i><span><b>A água e o corpo</b><small>O que a EPA associa a cada contaminante.</small></span></a><a href="#garrafas"><i class="ph-bold ph-coins"></i><span><b>Gastos com água e sabão</b><small>Garrafas, galões e limpeza.</small></span></a><a href="#sistema"><i class="ph-bold ph-drop-half-bottom"></i><span><b>O programa</b><small>O sistema por dentro e as garantias.</small></span></a></div></div></section>
+
+  <section class="faixa parada" id="duvidas"><div class="miolo"><h2>Perguntas que todo mundo faz</h2><div id="faq" style="margin-top:22px"></div>
+    <div class="linhaB" style="margin-top:32px"><a class="btn" href="#agendar">Agendar análise gratuita</a></div></div></section>
+
+  <section class="faixa parada" id="quem"><div class="miolo quemG"><img src="/img/rick-uniforme.webp" alt="Rick Silva com o uniforme da Aquafeel Solutions" width="960" height="1200" loading="lazy"><div class="fic"><h2>Quem vai à sua casa</h2><p class="lead">Sou o Rick (Henrique Silva), da Aquafeel Philly, e trabalho com a Aquafeel há 9 anos. Vou à sua cozinha, faço os testes na sua frente e explico cada resultado. Você decide com calma, sem compromisso.</p><p><b>Atendo em português, espanhol e inglês.</b></p><div class="linhaB"><a class="btn" href="/pt/quem-sou/" onclick="this.href={es:'/es/quien-soy/',en:'/en/about-rick/'}[Idioma.atual]||'/pt/quem-sou/'">Conheça o Rick</a></div></div></div></section>
+
+  <section class="faixa parada" id="clientes"><div class="miolo"><h2>Famílias contam como foi</h2><div class="dpS"><figure><video controls playsinline preload="none" poster="/video/dep/mae.webp" width="720" height="1280" aria-label="Mãe, região da Filadélfia"><source src="/video/dep/mae.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/mae-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/mae-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/mae-en.vtt"></video><blockquote>Foi uma das decisões mais importantes que eu tomei como mãe.</blockquote><figcaption>Mãe, região da Filadélfia</figcaption></figure><figure><video controls playsinline preload="none" poster="/video/dep/roger.webp" width="720" height="1280" aria-label="Roger"><source src="/video/dep/roger.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/roger-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/roger-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/roger-en.vtt"></video><blockquote>A água que a gente tem agora é totalmente diferente.</blockquote><figcaption>Roger</figcaption></figure><figure><video controls playsinline preload="none" poster="/video/dep/familia.webp" width="720" height="1280" aria-label="Cliente Aquafeel"><source src="/video/dep/familia.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/familia-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/familia-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/familia-en.vtt"></video><blockquote>Hoje eu posso sentir claramente a diferença na nossa água.</blockquote><figcaption>Cliente Aquafeel</figcaption></figure><figure><video controls playsinline preload="none" poster="/video/dep/thiago.webp" width="720" height="1280" aria-label="Thiago"><source src="/video/dep/thiago.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/thiago-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/thiago-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/thiago-en.vtt"></video><blockquote>Estamos muito felizes com todo o trabalho.</blockquote><figcaption>Thiago</figcaption></figure><figure><video controls playsinline preload="none" poster="/video/dep/thiagop.webp" width="720" height="1280" aria-label="Thiago P."><source src="/video/dep/thiagop.mp4" type="video/mp4"><track kind="captions" srclang="pt" label="Português" src="/video/dep/thiagop-pt.vtt" default><track kind="captions" srclang="es" label="Español" src="/video/dep/thiagop-es.vtt"><track kind="captions" srclang="en" label="English" src="/video/dep/thiagop-en.vtt"></video><blockquote>E foi a melhor decisão.</blockquote><figcaption>Thiago P.</figcaption></figure></div><p class="dpN">Opinião pessoal de clientes, na fala original e com legenda. Cada casa e cada água são diferentes.</p><div class="linhaB"><a class="btn" href="/pt/diario/" onclick="this.href={es:'/es/diario/',en:'/en/journal/'}[Idioma.atual]||'/pt/diario/'">Ver o Diário da água</a></div></div></section>
+<script>(function(){var V=[].slice.call(document.querySelectorAll('.dpS video'));V.forEach(function(v){v.addEventListener('play',function(){var l=(typeof Idioma!=='undefined'&&Idioma.atual)||document.documentElement.lang.slice(0,2);[].forEach.call(v.textTracks,function(t){t.mode=t.language===l?'showing':'disabled'});V.forEach(function(o){if(o!==v)o.pause()})})})})()</script>
+  <section class="faixa ce parada" id="agendar"><div class="miolo duas" style="align-items:start"><div class="fic">
+    <h2>Escolha um bom momento para testar a água</h2>
+    <p class="lead">A análise é gratuita, feita na sua cozinha, em cerca de uma hora. Vocês veem o resultado na hora e decidem sem compromisso.</p>
+    <ul class="lista"><li><i class="ph-bold ph-calendar-check"></i><span><b>Você escolhe o dia.</b> Confirmamos antes de ir.</span></li><li><i class="ph-bold ph-identification-badge"></i><span><b>O analista chega identificado</b>, com o nome que você recebeu na confirmação.</span></li><li><i class="ph-bold ph-hand-heart"></i><span><b>Toda a família pode participar.</b> As crianças gostam das provas.</span></li></ul>
+    <p class="aviso">Somos uma empresa privada, sem vínculo com o governo ou a companhia de água. A visita inclui a apresentação dos nossos sistemas.</p></div>
+    <div class="cart"><form id="formAg" class="fic"><div class="g2"><label>Nome<input type="text" id="ag-nome" required autocomplete="name"></label><label>Telefone<input type="tel" id="ag-fone" required autocomplete="tel" inputmode="tel"></label><label>E-mail<input type="email" id="ag-email" autocomplete="email"></label><label>ZIP<input type="text" id="ag-zip" required inputmode="numeric" maxlength="5" autocomplete="postal-code"></label><label>Cidade<input type="text" id="ag-cidade" autocomplete="address-level2"></label><label>Água<select id="ag-ag"><option value="cidade">Da cidade</option><option value="poco">De poço</option></select></label><label>Melhor dia<select id="ag-dia"><option>Dia de semana</option><option>Sábado</option><option>Domingo</option></select></label><label>Melhor horário<select id="ag-hora"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label></div>
+    <label class="chk"><input type="checkbox" id="ag-ok" required><span>Aceito receber ligação, mensagem e e-mail sobre este pedido. Posso cancelar quando quiser.</span></label>
+    <button class="btn cheio"><i class="ph-bold ph-calendar-plus"></i> Pedir minha análise</button><p class="aviso" id="agM" aria-live="polite"></p></form>
+    <div id="agF" class="fic" tabindex="-1" hidden><i class="ph-bold ph-paper-plane-tilt bola"></i><h3 style="font-size:26px">Falta só enviar</h3><p>Escrevemos a mensagem com os seus dados. Abra, confira e toque em enviar. Respondemos para confirmar o dia e o horário.</p><a class="btn cheio" id="agW" target="_blank" rel="noopener"><i class="ph-bold ph-whatsapp-logo"></i> <span>Enviar pelo WhatsApp</span></a><a class="btn s cheio" id="agS"><i class="ph-bold ph-chat-text"></i> <span>Enviar por mensagem de texto</span></a><button class="link" type="button" id="agV">Corrigir meus dados</button></div></div>
+  </div></section>
+  <section class="faixa ce parada" id="fimT" data-tela="fim"><div class="miolo"><h2>E a água da sua casa?</h2><p class="lead">A análise é gratuita, feita na sua cozinha, em cerca de uma hora.</p><div class="linhaB"><a class="btn" href="#agendar"><i class="ph-bold ph-calendar-check"></i> <span>Quero minha análise</span></a><a class="btn s" id="fimP" href="#aprender"></a></div><a class="link" href="#inicio" style="display:inline-block;margin-top:18px">Voltar à página principal</a></div></section>
+</main>
+
+<div class="modo" id="modoLab" hidden><div class="pain"><div class="papel" id="lab"></div></div></div>
+<div class="modo" id="modoFecha" hidden><div class="pain"><div class="papel" id="fecha"></div></div></div>
+<div class="cheia" id="pin" hidden></div>
+<div class="cheia" id="modoAna" hidden></div>
+<div class="cheia" id="modoCli" hidden></div>
+
+<footer id="rodape"><div class="miolo"><img src="/img/selo.png" alt="Selo Aquafeel Philly Water &amp; Health" width="130" height="130" loading="lazy"><div><p><b>Aquafeel Philly Water &amp; Health.</b> Tratamento de água residencial em Pennsylvania, New Jersey, Delaware, Maryland e Virginia. Somos uma empresa privada, sem vínculo com o governo, a EPA ou a companhia de água.</p>
+<p class="marcas"><span>Marcas do programa:</span> <a href="https://www.watts.com/" target="_blank" rel="noopener">Watts</a> <a href="https://pureselects.com/" target="_blank" rel="noopener">Pure Selects</a></p><p class="dir"><span>© 2026 Aquafeel Solutions e B Innovation Marketing. Todos os direitos reservados.</span> <span>Criado por B Innovation Marketing.</span></p>
+<nav id="cidS" aria-label="Water by city"><a href="/en/journal/" hreflang="en">Water journal</a> <a href="/es/diario/" hreflang="es">Diario del agua</a> <a href="/pt/diario/">Diário da água</a> <a href="/en/about-rick/" hreflang="en">Meet Rick</a> <a href="/es/quien-soy/" hreflang="es">Conoce a Rick</a> <a href="/pt/quem-sou/">Conheça o Rick</a> <a href="/en/" hreflang="en">Free water test in PA and NJ</a> <a href="/es/" hreflang="es">Análisis de agua gratis</a> <a href="/pt/">Análise de água por cidade</a> <a href="/en/water-test/philadelphia-pa/" hreflang="en">Philadelphia, PA</a> <a href="/en/water-test/bensalem-pa/" hreflang="en">Bensalem, PA</a> <a href="/en/water-test/bristol-levittown-pa/" hreflang="en">Bristol and Levittown, PA</a> <a href="/en/water-test/norristown-pa/" hreflang="en">Norristown, PA</a> <a href="/en/water-test/allentown-pa/" hreflang="en">Allentown, PA</a> <a href="/en/water-test/reading-pa/" hreflang="en">Reading, PA</a> <a href="/en/water-test/camden-nj/" hreflang="en">Camden, NJ</a> <a href="/en/water-test/cherry-hill-nj/" hreflang="en">Cherry Hill, NJ</a> <a href="/en/water-test/trenton-nj/" hreflang="en">Trenton, NJ</a> <a href="/en/water-test/newark-nj/" hreflang="en">Newark, NJ</a> <a href="/en/water-test/elizabeth-nj/" hreflang="en">Elizabeth, NJ</a> <a href="/en/water-test/vineland-nj/" hreflang="en">Vineland, NJ</a></nav><details><summary>Fontes dos dados</summary><div id="fontes"></div></details></div></div></footer>
+
+<div id="prog"><span class="gotaP" id="gotaP" role="img" aria-label="Progresso da visita"><i></i></span><button id="ant" type="button" aria-label="Etapa anterior"><i class="ph-bold ph-arrow-up"></i></button><button id="prox" class="v" type="button" aria-label="Próxima etapa"><i class="ph-bold ph-arrow-down"></i></button></div>
+
+<dialog id="dlgAna" aria-labelledby="anaT"><button class="fecha" type="button" aria-label="Fechar"><i class="ph-bold ph-x"></i></button>
+  <img src="/img/bairro.jpg" alt="Vista aérea de um bairro residencial" width="1000" height="454">
+  <div class="dc"><p class="selo"><i class="ph-bold ph-drop"></i> <span>Análise de água gratuita</span></p>
+  <h3 id="anaT">Descubra o que tem na água da sua casa</h3>
+  <ol class="mini"><li><i class="ph-bold ph-calendar-check"></i><span>Você escolhe o dia e a hora.</span></li><li><i class="ph-bold ph-flask"></i><span>Um analista faz seis provas na sua cozinha, em cerca de uma hora.</span></li><li><i class="ph-bold ph-clipboard-text"></i><span>Você vê o resultado na hora e decide sem compromisso.</span></li></ol>
+  <div id="contato"></div><button class="btn s cheio" type="button" id="anaVer">Conhecer a apresentação</button>
+  <p class="aviso">Somos uma empresa privada, sem vínculo com o governo ou a companhia de água. A visita inclui a apresentação dos nossos sistemas.</p></div></dialog>
+
+<dialog id="dlgFam"><form method="dialog" id="formFam"><div class="idi seg" role="group" aria-label="Idioma"><button type="button" data-l="pt" lang="pt">Português</button><button type="button" data-l="es" lang="es">Español</button><button type="button" data-l="en" lang="en">English</button></div>
+  <h3 style="font-size:26px">Quem está com a gente hoje?</h3>
+  <label>Nome da esposa<input type="text" id="nEsposa" autocomplete="off" placeholder="Ex.: Ana"></label>
+  <label>Nome do esposo<input type="text" id="nEsposo" autocomplete="off" placeholder="Ex.: João"></label>
+  <label>Onde moram<select id="nEstado"><option value="PA">Pennsylvania</option><option value="NJ">New Jersey</option><option value="DE">Delaware</option><option value="MD">Maryland</option><option value="VA">Virginia</option></select></label>
+  <p class="aviso">Pode preencher só um nome. Os dados da visita ficam na ficha da família.</p>
+  <button class="btn cheio" value="ok">Continuar</button></form></dialog>
+
+<script src="/js/traducoes.js?v=990e1f2d"></script>
+<script src="/js/idioma.js?v=25d2b510"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="/js/cena.js?v=a92a5341"></script>
+<script src="/js/dados.js?v=dd7efd59"></script>
+<script src="/js/epa.js?v=58349364"></script>
+<script src="/js/agua.js?v=aebf1fe0"></script>
+<script src="/js/simulador.js?v=0c560429"></script>
+<dialog id="dlgFicha" aria-labelledby="ficT"></dialog>
+<script src="/js/crm.js?v=6f5ac37c"></script>
+<script src="/js/rede.js?v=e093ad1d"></script>
+<script src="/js/fotos.js?v=47a28237"></script>
+<script src="/js/app.js?v=0a842c01"></script>
+<script src="/js/analise.js?v=b0bd891e"></script>
+<script src="/js/ondas.js?v=2cc73292"></script>
+<script src="/js/abre.js?v=d159ce15"></script>
+<script src="/js/legenda.js?v=23d4d8ae"></script>
+<script src="/js/volta.js?v=3c670d86"></script>
+<script src="/js/som.js?v=dd535377"></script>
+<script src="/js/codigo.js?v=72195faf"></script>
+<script src="/js/gesto.js?v=a2e4464b"></script>
+</body>
+</html>
